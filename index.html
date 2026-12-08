@@ -1050,7 +1050,7 @@
       { title: "2. Phòng Ở & Giường Kín Đáo Riêng Tư", file: "20260813_101327.mp4", id: "1NkLnrNWpEv3OfZdDsfPOy-RCQ3hcquz_", thumbFile: "20260813_094807.jpg", thumbId: "1mpEAoKIP2F0lZwxYDHzcM3m5eKfO1X4b", duration: "Video thực tế" },
       { title: "3. Góc Bếp Gọn Gàng & Tiện Nghi Sinh Hoạt", file: "Cali-House-Reel-15-08-Goc-Bep.mp4", id: "1KMQU4hpO5sdVBUEmXmTFv-kdze0-QSGn", thumbFile: "20260813_105835.jpg", thumbId: "1zy6BqR2BOoIUiz5UB8wDUvjkENBZNo3K", duration: "Video thực tế" },
       { title: "4. Thang Máy & Hành Lang Thoáng Sạch", file: "20260813_101300.mp4", id: "1j65ifkf3-izGWP1KcPQwYceYTFmuBoFB", thumbFile: "20260813_110152.jpg", thumbId: "1k1y_G9u-5vu0afJgKxeORXox_gjlYKYz", duration: "Video thực tế" },
-      { title: "5. Lối Dốc Hầm Giữ Xe & Trạm Sạc Xe Điện", file: "20260813_110609.mp4", id: "1arjo5TqMI3_KgE5J_T2zeCNEGghQONzr", thumbFile: "20260813_092810.jpg", thumbId: "1o-vZAzd1qshueopgbnV7p1vqxOHvlMxs", duration: "Video thực tế" }
+      { title: "5. Sảnh Lễ Tân & Không Gian 'Về Cali House Là Về Nhà'", file: "20260813_105714.mp4", id: "", localDirect: true, thumbFile: "20260813_105857.jpg", thumbId: "1hDSRC6eMjtRQz2Ie2zK2085nTVtxWIZk", duration: "Video thực tế" }
     ];
 
     const ZALO_URL = "https://zalo.me/0962997188";
@@ -1411,7 +1411,7 @@
       const stage = document.getElementById("video-player-stage");
       if (offlineFileMap[v.file]) {
         stage.innerHTML = `<video src="${offlineFileMap[v.file]}" controls autoplay playsinline class="w-full h-full bg-black"></video>`;
-      } else if (isLocalEnv) {
+      } else if (isLocalEnv || v.localDirect) {
         stage.innerHTML = `<video src="./${v.file}" controls autoplay playsinline onerror="fallbackVideoToDrive('${v.id}')" class="w-full h-full bg-black"></video>`;
       } else {
         fallbackVideoToDrive(v.id);
