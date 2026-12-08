@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CALI HOUSE - NGÔI NHÀ SINH VIÊN | 15 Tô Hiệu, Đông Hòa, TP.HCM</title>
+  <meta name="description" content="Cali House - Ngôi Nhà Sinh Viên tại 15 Tô Hiệu, P. Đông Hòa, TP.HCM sát Làng ĐHQG. Đặc quyền 3 Miễn Phí (Nước, Giặt chung, Phí dịch vụ). Giá từ 1,7tr/tháng. Liên hệ chính chủ Ms. Lan 0962 997 188." />
+  <meta property="og:title" content="CALI HOUSE - NGÔI NHÀ SINH VIÊN | Về Cali House Là Về Nhà" />
+  <meta property="og:description" content="Ký túc xá / Nhà trọ sinh viên cao cấp sát Làng ĐHQG TP.HCM. 3 Miễn Phí, khóa vân tay, thang máy, hầm xe bảo vệ 24/7. Liên hệ Ms. Lan Chủ nhà: 0962 997 188." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#0f4c5c',
+            },
+            accent: {
+              50: '#fff7ed',
+              100: '#ffedd5',
+              500: '#f97316',
+              600: '#ea580c',
+              700: '#c2410c',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+    .glass-header {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .hero-gradient {
+      background: linear-gradient(135deg, #0f4c5c 0%, #134e4a 55%, #0f172a 100%);
+    }
+    .card-hover {
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px -10px rgba(15, 76, 92, 0.16);
+    }
+    .toast-enter {
+      animation: slideUpFade 0.28s ease forwards;
+    }
+    @keyframes slideUpFade {
+      from { opacity: 0; transform: translate(-50%, 16px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    /* Custom range slider */
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #ea580c;
+      cursor: pointer;
+      border: 3px solid #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    }
+    /* Hide scrollbar for horizontal pill filters on mobile */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="pb-20 md:pb-0">
+
+  <!-- CẤU HÌNH DỮ LIỆU ĐỘNG (ĐƯỢC GHI ĐÈ KHI CHỦ NHÀ XUẤT BẢN 1 CHẠM) -->
+  <script id="cali-house-config" type="application/json">
+{
+  "pin": "1509",
+  "announcement": "🔥 ĐẶC QUYỀN 3 MIỄN PHÍ (Nước + Giặt + Phí dịch vụ) • Giá từ 1,7tr/tháng • Sát Làng ĐHQG TP.HCM",
+  "extraNotice": "",
+  "prices": {
+    "room4Corridor": 1700000,
+    "room4Skylight": 1900000,
+    "room2Skylight": 2700000,
+    "electricPerKwh": 3500,
+    "parkingFee": 100000,
+    "depositMonths": 1
+  },
+  "rooms": [
+    {
+      "id": "r105",
+      "code": "Phòng 105",
+      "gender": "nam",
+      "type": "giuong",
+      "slotsText": "Còn 01 giường Nam",
+      "slotsCount": 1,
+      "status": "Vào ở ngay",
+      "priceText": "1,7tr – 1,9tr/tháng",
+      "highlight": false,
+      "note": "Phòng Nam riêng biệt, đầy đủ nội thất, có rèm che riêng tư từng giường."
+    },
+    {
+      "id": "r205",
+      "code": "Phòng 205",
+      "gender": "nu",
+      "type": "giuong",
+      "slotsText": "Còn 01 giường Nữ",
+      "slotsCount": 1,
+      "status": "Vào ở ngay",
+      "priceText": "1,7tr – 1,9tr/tháng",
+      "highlight": false,
+      "note": "Phòng Nữ riêng biệt, an ninh khóa vân tay, cửa sổ thoáng mát."
+    },
+    {
+      "id": "r401",
+      "code": "Phòng 401",
+      "gender": "nam",
+      "type": "giuong",
+      "slotsText": "Còn 02 giường Nam",
+      "slotsCount": 2,
+      "status": "Vào ở ngay",
+      "priceText": "1,7tr – 1,9tr/tháng",
+      "highlight": false,
+      "note": "Tầng 4 cao ráo thoáng gió, có thang máy tốc độ cao, mỗi tầng 2 máy giặt miễn phí."
+    },
+    {
+      "id": "r502",
+      "code": "Phòng 502",
+      "gender": "all",
+      "type": "nguyen-phong",
+      "slotsText": "Trống NGUYÊN PHÒNG 4 giường",
+      "slotsCount": 4,
+      "status": "Trống từ 01/01/2027 (Nhận cọc giữ chỗ ngay)",
+      "priceText": "Từ 1,7tr/giường (hoặc thuê phòng 2 người 2,7tr/giường)",
+      "highlight": true,
+      "note": "Có thể linh hoạt thuê làm phòng 2 người cho nhóm bạn thân. Rất thích hợp lập nhóm ở chung!"
+    }
+  ]
+}
+  </script>
+
+  <!-- 1. THANH THÔNG BÁO TRÊN CÙNG -->
+  <div class="bg-accent-600 text-white text-xs sm:text-sm font-medium py-2 px-3 text-center">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+      <span id="top-announcement-text">🔥 ĐẶC QUYỀN 3 MIỄN PHÍ (Nước + Giặt + Phí dịch vụ) • Giá từ 1,7tr/tháng • Sát Làng ĐHQG TP.HCM</span>
+      <span class="hidden sm:inline text-white/70">|</span>
+      <span class="inline-flex items-center gap-1.5 bg-white/15 px-2.5 py-0.5 rounded-full text-xs font-semibold">
+        <span class="w-2 h-2 rounded-full bg-emerald-300 animate-pulse"></span>
+        <span id="live-scarcity-badge">Đang còn 4 vị trí trống</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- HEADER ĐIỀU HƯỚNG DÍNH (STICKY HEADER) -->
+  <header class="sticky top-0 z-40 glass-header border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-brand-900 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">
+          CH
+        </div>
+        <div>
+          <div class="font-extrabold text-brand-900 text-sm sm:text-base leading-tight tracking-tight">CALI HOUSE</div>
+          <div class="text-[11px] text-slate-500 font-medium hidden sm:block">Về Cali House Là Về Nhà • 15 Tô Hiệu</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+        <a href="#phong-trong" class="hover:text-brand-700 transition">Phòng Trống</a>
+        <a href="#bang-gia" class="hover:text-brand-700 transition">Bảng Giá &amp; Dự Toán</a>
+        <a href="#video-thuc-te" class="hover:text-brand-700 transition">Video Review</a>
+        <a href="#thu-vien" class="hover:text-brand-700 transition">Hình Ảnh Thực Tế</a>
+        <a href="#tien-ich" class="hover:text-brand-700 transition">Tiện Ích &amp; Nội Quy</a>
+        <a href="#vi-tri" class="hover:text-brand-700 transition">Bản Đồ</a>
+      </nav>
+
+      <!-- Header Actions (100% Chính chủ Ms. Lan) -->
+      <div class="flex items-center gap-2">
+        <a href="tel:0962997188" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-brand-900/20 bg-brand-50 text-brand-900 font-bold text-xs sm:text-sm hover:bg-brand-100 transition">
+          <svg class="w-4 h-4 text-brand-700" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          <span>0962 997 188</span>
+        </a>
+        <a href="https://zalo.me/0962997188" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm shadow-sm transition">
+          <span>Zalo Ms. Lan</span>
+        </a>
+        <button onclick="openPinModal()" title="Chủ nhà cập nhật dữ liệu" class="inline-flex items-center gap-1 px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+          <span class="hidden md:inline">Chủ nhà</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- THÔNG BÁO BỔ SUNG TỪ CHỦ NHÀ (HIỆN KHI CÓ NỘI DUNG) -->
+  <div id="extra-notice-banner" class="hidden bg-amber-50 border-b border-amber-200 text-amber-900 px-4 py-2.5 text-center text-sm font-semibold">
+    <div class="max-w-7xl mx-auto flex items-center justify-center gap-2">
+      <span>📢</span>
+      <span id="extra-notice-text"></span>
+    </div>
+  </div>
+
+  <!-- 2. HERO SECTION -->
+  <section class="hero-gradient text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 24px 24px;"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 border border-white/20 rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-medium backdrop-blur-sm">
+            <span class="bg-emerald-400 text-slate-950 font-bold px-2 py-0.5 rounded-full text-[11px]">CHÍNH CHỦ</span>
+            <span>📍 15 Tô Hiệu, P. Đông Hòa, TP.HCM (Sát Làng ĐHQG)</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+            CALI HOUSE <span class="text-amber-300 block sm:inline">— NGÔI NHÀ SINH VIÊN</span>
+          </h1>
+          <p class="text-lg sm:text-xl text-teal-50 font-medium">
+            Slogan: <span class="italic font-bold text-white">"Về Cali House Là Về Nhà"</span> — Chỉ 3–6 phút tới ĐH Quốc Tế IU, Bách Khoa, KHTN, CNTT, UEL, KHXH&amp;NV.
+          </p>
+
+          <!-- 3 Miễn Phí Độc Quyền -->
+          <div class="bg-white/10 border border-white/20 rounded-2xl p-4 sm:p-5 backdrop-blur-sm">
+            <div class="text-xs uppercase tracking-wider text-amber-300 font-bold mb-3 flex items-center gap-2">
+              <span>✨ ĐẶC QUYỀN "3 MIỄN PHÍ" ĐỘC QUYỀN TẠI CALI HOUSE</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="bg-white/10 rounded-xl p-3 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-emerald-400/20 text-emerald-300 flex items-center justify-center font-bold text-lg">💧</div>
+                <div>
+                  <div class="font-bold text-sm">Nước sinh hoạt</div>
+                  <div class="text-xs text-emerald-300 font-bold">FREE 100%</div>
+                </div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-emerald-400/20 text-emerald-300 flex items-center justify-center font-bold text-lg">🧺</div>
+                <div>
+                  <div class="font-bold text-sm">Giặt chung (2 máy/tầng)</div>
+                  <div class="text-xs text-emerald-300 font-bold">FREE 100%</div>
+                </div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-emerald-400/20 text-emerald-300 flex items-center justify-center font-bold text-lg">🏢</div>
+                <div>
+                  <div class="font-bold text-sm">Phí dịch vụ chung</div>
+                  <div class="text-xs text-emerald-300 font-bold">FREE 100%</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero CTAs -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+            <a href="#phong-trong" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-bold text-base shadow-lg shadow-orange-950/30 transition">
+              <span>🔍 Xem Phòng Trống Hiện Tại</span>
+            </a>
+            <a href="#dat-lich" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white text-brand-900 hover:bg-teal-50 font-bold text-base shadow-lg transition">
+              <span>📅 Đặt Lịch Xem Phòng Với Ms. Lan</span>
+            </a>
+          </div>
+
+          <!-- Trust Strip -->
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-teal-100/90 pt-1">
+            <span class="flex items-center gap-1.5">✅ 1 Hầm 5 Lầu + Thang máy</span>
+            <span class="flex items-center gap-1.5">✅ Khóa vân tay + Bảo vệ 24/7</span>
+            <span class="flex items-center gap-1.5">✅ Hỗ trợ xe điện</span>
+            <span class="flex items-center gap-1.5">✅ Xách vali vào ở ngay</span>
+          </div>
+        </div>
+
+        <!-- Right Visual + Host Card -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="relative rounded-2xl overflow-hidden border-2 border-white/20 shadow-2xl bg-slate-800 aspect-[4/3]">
+            <img
+              id="hero-main-img"
+              data-filename="01-Cali-House-Ra-Mat.png"
+              data-drive-id="1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd"
+              src="https://drive.google.com/thumbnail?id=1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd&sz=w1200"
+              onerror="handleMediaError(this, '01-Cali-House-Ra-Mat.png', '1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd')"
+              alt="Toàn cảnh mặt tiền Cali House 15 Tô Hiệu trời xanh"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute bottom-3 left-3 right-3 bg-slate-950/75 backdrop-blur-md rounded-xl p-3 flex items-center justify-between gap-3 border border-white/10">
+              <div>
+                <div class="text-xs text-amber-300 font-bold">MẶT TIỀN THỰC TẾ 100%</div>
+                <div class="text-sm font-semibold text-white">15 Tô Hiệu, P. Đông Hòa, TP.HCM</div>
+              </div>
+              <button onclick="openLightboxByFile('01-Cali-House-Ra-Mat.png')" class="shrink-0 px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-semibold text-white transition">
+                Phóng to
+              </button>
+            </div>
+          </div>
+
+          <!-- Thẻ thông tin chính chủ duy nhất -->
+          <div class="bg-white text-slate-900 rounded-2xl p-4 shadow-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border border-teal-100">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-brand-900 text-white flex items-center justify-center font-extrabold text-lg shrink-0">
+                ML
+              </div>
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Chính chủ trực tiếp cho thuê</div>
+                <div class="font-extrabold text-base text-slate-900">Ms. Lan Chủ nhà</div>
+                <div class="text-xs text-slate-500">Không qua trung gian • Hỗ trợ xem phòng mọi ngày</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 w-full sm:w-auto">
+              <a href="tel:0962997188" class="flex-1 sm:flex-initial text-center px-3.5 py-2 rounded-xl bg-brand-900 hover:bg-brand-800 text-white font-bold text-xs transition">
+                📞 0962 997 188
+              </a>
+              <a href="https://zalo.me/0962997188" target="_blank" rel="noopener" class="flex-1 sm:flex-initial text-center px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs transition">
+                💬 Zalo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THANH NẠP THƯ MỤC OFFLINE (TIỆN LỢI KHI XEM TRÊN MÁY TÍNH) -->
+  <div class="bg-slate-100 border-b border-slate-200 py-2.5 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+      <div class="flex items-center gap-2">
+        <span class="font-semibold text-slate-700">📷 Cam kết 100% Ảnh &amp; Video thực tế tại Cali House.</span>
+        <span id="offline-status-text" class="hidden sm:inline text-slate-500">Nếu xem offline không có mạng, chọn thư mục gốc trên máy tính để nạp ảnh/video trực tiếp.</span>
+      </div>
+      <label class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-slate-300 hover:border-brand-600 text-slate-700 font-semibold shadow-sm transition">
+        <span>📁 Chọn thư mục D:\CALI HOUSE (Offline)</span>
+        <input type="file" webkitdirectory directory multiple class="hidden" onchange="loadOfflineFolder(this.files)" />
+      </label>
+    </div>
+  </div>
+
+  <!-- 3. DANH SÁCH PHÒNG TRỐNG THỰC TẾ (#phong-trong) -->
+  <section id="phong-trong" class="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-accent-600 bg-accent-50 px-3 py-1 rounded-full mb-2">Cập nhật trực tiếp từ Ms. Lan</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Quỹ Phòng Trống Thực Tế</h2>
+        <p class="text-slate-600 mt-1 text-sm sm:text-base">Giường trên &amp; giường dưới <strong>ĐỒNG GIÁ</strong> • Phân phòng Nam/Nữ riêng biệt • Xách vali vào ở ngay.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="openPinModal()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold shadow-sm transition">
+          <span>⚙️ Chủ nhà cập nhật (Ms. Lan)</span>
+        </button>
+        <button onclick="shareRoomSummary()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 text-xs sm:text-sm font-semibold transition">
+          <span>🔗 Gửi bạn thân / Ba mẹ xem</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bộ lọc nhanh -->
+    <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-6" id="room-filter-bar">
+      <button onclick="setRoomFilter('all')" data-filter="all" class="room-filter-btn active px-4 py-2 rounded-full text-sm font-bold bg-brand-900 text-white whitespace-nowrap transition">Tất cả phòng</button>
+      <button onclick="setRoomFilter('nam')" data-filter="nam" class="room-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-brand-600 whitespace-nowrap transition">👨 Giường Nam</button>
+      <button onclick="setRoomFilter('nu')" data-filter="nu" class="room-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-brand-600 whitespace-nowrap transition">👩 Giường Nữ</button>
+      <button onclick="setRoomFilter('nguyen-phong')" data-filter="nguyen-phong" class="room-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-brand-600 whitespace-nowrap transition">🏠 Nguyên phòng</button>
+    </div>
+
+    <!-- Grid phòng trống render từ JS -->
+    <div id="rooms-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+    <!-- TỐI ƯU CHUYỂN ĐỔI: GỢI Ý PHÒNG PHÙ HỢP TRONG 10 GIÂY -->
+    <div class="mt-10 bg-gradient-to-r from-brand-50 to-amber-50 border border-brand-200/80 rounded-2xl p-5 sm:p-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+        <div class="space-y-1">
+          <div class="text-xs font-bold uppercase tracking-wider text-brand-800">⚡ Trợ lý chọn phòng nhanh 10 giây</div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">Bạn chưa biết chọn phòng nào? Hãy chọn nhu cầu của bạn:</h3>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 flex-1 max-w-2xl">
+          <select id="quiz-gender" onchange="runRoomMatcher()" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-600">
+            <option value="nam">Tôi tìm giường Nam</option>
+            <option value="nu">Tôi tìm giường Nữ</option>
+            <option value="group">Nhóm bạn thuê nguyên phòng</option>
+          </select>
+          <select id="quiz-timing" onchange="runRoomMatcher()" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-600">
+            <option value="now">Cần vào ở ngay</option>
+            <option value="future">Đặt cọc giữ chỗ trước</option>
+          </select>
+          <button onclick="runRoomMatcher(true)" class="px-4 py-2.5 rounded-xl bg-brand-900 hover:bg-brand-800 text-white text-sm font-bold transition">
+            Gợi ý phòng hợp nhất →
+          </button>
+        </div>
+      </div>
+      <div id="quiz-result" class="mt-4 hidden bg-white rounded-xl p-4 border border-brand-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3"></div>
+    </div>
+  </section>
+
+  <!-- 4. BẢNG GIÁ & CÔNG CỤ DỰ TOÁN CHI PHÍ HÀNG THÁNG (#bang-gia) -->
+  <section id="bang-gia" class="py-14 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-3 py-1 rounded-full mb-2">Minh bạch 100% — Không phí ẩn</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Bảng Giá Niêm Yết &amp; Công Cụ Dự Toán Chi Phí</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">Giường trên &amp; giường dưới <strong>ĐỒNG GIÁ</strong>. Sinh viên tự tính tổng chi phí hàng tháng trước khi qua xem phòng.</p>
+      </div>
+
+      <!-- 3 Mức giá phòng -->
+      <div class="grid md:grid-cols-3 gap-6 mb-10">
+        <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/70 card-hover flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase text-slate-500 mb-1">Tiết kiệm tối đa</div>
+            <h3 class="text-xl font-extrabold text-slate-900">Phòng 4 người — Cửa sổ hành lang</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span id="price-display-4c" class="text-3xl font-extrabold text-brand-900">1.700.000đ</span>
+              <span class="text-sm text-slate-500">/ giường / tháng</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600">
+              <li>✅ Giường trên &amp; dưới đồng giá</li>
+              <li>✅ Rèm che riêng tư từng giường</li>
+              <li>✅ Full nội thất: máy lạnh, tủ lạnh, bàn học</li>
+              <li>✅ Miễn phí nước, giặt chung &amp; phí dịch vụ</li>
+            </ul>
+          </div>
+          <button onclick="selectCalcRoom('room4Corridor')" class="mt-6 w-full py-2.5 rounded-xl border border-brand-900 text-brand-900 hover:bg-brand-900 hover:text-white font-bold text-sm transition">
+            Chọn để dự toán chi phí
+          </button>
+        </div>
+
+        <div class="rounded-2xl border-2 border-accent-500 p-6 bg-white shadow-lg relative card-hover flex flex-col justify-between">
+          <div class="absolute -top-3 right-5 bg-accent-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">ĐƯỢC CHỌN NHIỀU NHẤT</div>
+          <div>
+            <div class="text-xs font-bold uppercase text-accent-600 mb-1">Thoáng mát tự nhiên</div>
+            <h3 class="text-xl font-extrabold text-slate-900">Phòng 4 người — Cửa sổ trời</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span id="price-display-4s" class="text-3xl font-extrabold text-accent-600">1.900.000đ</span>
+              <span class="text-sm text-slate-500">/ giường / tháng</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600">
+              <li>✅ Cửa sổ trời đón nắng gió tự nhiên</li>
+              <li>✅ Giường trên &amp; dưới đồng giá</li>
+              <li>✅ Rèm che kín đáo + tủ cá nhân có khóa</li>
+              <li>✅ Miễn phí nước, giặt chung &amp; phí dịch vụ</li>
+            </ul>
+          </div>
+          <button onclick="selectCalcRoom('room4Skylight')" class="mt-6 w-full py-2.5 rounded-xl bg-accent-600 hover:bg-accent-700 text-white font-bold text-sm transition">
+            Chọn để dự toán chi phí
+          </button>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/70 card-hover flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase text-brand-700 mb-1">Không gian riêng tư</div>
+            <h3 class="text-xl font-extrabold text-slate-900">Phòng 2 người — Cửa sổ trời</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span id="price-display-2s" class="text-3xl font-extrabold text-brand-900">2.700.000đ</span>
+              <span class="text-sm text-slate-500">/ giường / tháng</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600">
+              <li>✅ Chỉ 2 bạn/phòng, cực kỳ yên tĩnh học tập</li>
+              <li>✅ Cửa sổ trời thoáng sáng, view đẹp</li>
+              <li>✅ Full nội thất cao cấp, xách vali vào ở</li>
+              <li>✅ Miễn phí nước, giặt chung &amp; phí dịch vụ</li>
+            </ul>
+          </div>
+          <button onclick="selectCalcRoom('room2Skylight')" class="mt-6 w-full py-2.5 rounded-xl border border-brand-900 text-brand-900 hover:bg-brand-900 hover:text-white font-bold text-sm transition">
+            Chọn để dự toán chi phí
+          </button>
+        </div>
+      </div>
+
+      <!-- Bảng 6 hạng mục phí dịch vụ + Công cụ tính nhanh -->
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- 6 hạng mục phí dịch vụ -->
+        <div class="lg:col-span-6 bg-slate-50 rounded-2xl border border-slate-200 p-6">
+          <h3 class="text-lg font-extrabold text-slate-900 mb-4 flex items-center gap-2">
+            <span>📋 Chi Tiết 6 Hạng Mục Phí Dịch Vụ</span>
+          </h3>
+          <div class="divide-y divide-slate-200 text-sm">
+            <div class="py-3 flex items-center justify-between">
+              <span class="font-medium text-slate-700">1. Nước sinh hoạt</span>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs">FREE 100%</span>
+            </div>
+            <div class="py-3 flex items-center justify-between">
+              <span class="font-medium text-slate-700">2. Giặt chung (2 máy giặt / tầng)</span>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs">FREE 100%</span>
+            </div>
+            <div class="py-3 flex items-center justify-between">
+              <span class="font-medium text-slate-700">3. Phí dịch vụ chung (thang máy, vệ sinh, rác)</span>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs">FREE 100%</span>
+            </div>
+            <div class="py-3 flex items-center justify-between">
+              <span class="font-medium text-slate-700">4. Tiền điện (đồng hồ riêng từng phòng)</span>
+              <span id="fee-display-electric" class="font-bold text-slate-900">3.500đ / 1 kWh</span>
+            </div>
+            <div class="py-3 flex items-center justify-between">
+              <span class="font-medium text-slate-700">5. Phí giữ xe hầm có bảo vệ 24/7</span>
+              <span id="fee-display-parking" class="font-bold text-slate-900">100.000đ / xe / tháng</span>
+            </div>
+            <div class="py-3 flex items-center justify-between">
+              <span class="font-medium text-slate-700">6. Tiền cọc hợp đồng</span>
+              <span id="fee-display-deposit" class="font-bold text-brand-900">01 tháng tiền phòng</span>
+            </div>
+          </div>
+
+          <!-- TỐI ƯU CHUYỂN ĐỔI: SO SÁNH TIẾT KIỆM -->
+          <div class="mt-5 bg-emerald-50 border border-emerald-200 rounded-xl p-4">
+            <div class="font-bold text-emerald-900 text-sm mb-1">💡 Tại sao ở Cali House tiết kiệm hơn thuê trọ ngoài?</div>
+            <p class="text-xs text-emerald-800 leading-relaxed">
+              Thuê phòng trọ ngoài thường tốn thêm <strong>500.000đ – 800.000đ/tháng</strong> cho nước, phí quản lý, rác, giặt ủi ngoài tiệm và phải bỏ <strong>5–7 triệu</strong> mua sắm nệm, tủ, bàn học, tủ lạnh. Tại Cali House, tất cả đã sẵn sàng &amp; <strong>Miễn phí 3 khoản thiết yếu</strong>!
+            </p>
+          </div>
+        </div>
+
+        <!-- Công cụ tính nhanh chi phí tương tác -->
+        <div class="lg:col-span-6 bg-brand-900 text-white rounded-2xl p-6 shadow-xl">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-lg font-extrabold flex items-center gap-2">🧮 Công Cụ Dự Toán Chi Phí / Tháng</h3>
+            <span class="text-xs bg-white/15 px-2.5 py-1 rounded-full">Cập nhật tức thì</span>
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-teal-100 mb-1.5">1. Chọn loại phòng bạn muốn ở:</label>
+              <select id="calc-room-type" onchange="updateCalculator()" class="w-full px-3.5 py-2.5 rounded-xl bg-white text-slate-900 font-bold text-sm focus:outline-none">
+                <option value="room4Corridor">Phòng 4 người — Cửa sổ hành lang (1.700.000đ)</option>
+                <option value="room4Skylight" selected>Phòng 4 người — Cửa sổ trời thoáng mát (1.900.000đ)</option>
+                <option value="room2Skylight">Phòng 2 người — Cửa sổ trời riêng tư (2.700.000đ)</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-teal-100 mb-1.5">2. Bạn có gửi xe dưới hầm (bảo vệ 24/7)?</label>
+              <div class="grid grid-cols-2 gap-2.5">
+                <button type="button" onclick="setCalcParking(false)" id="btn-park-no" class="py-2.5 px-3 rounded-xl text-sm font-bold border border-white/25 bg-white/10 hover:bg-white/20 transition">Không gửi xe (0đ)</button>
+                <button type="button" onclick="setCalcParking(true)" id="btn-park-yes" class="py-2.5 px-3 rounded-xl text-sm font-bold border-2 border-amber-400 bg-amber-400/20 text-amber-200 transition">Có gửi xe (+100.000đ)</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between text-xs font-semibold text-teal-100 mb-1.5">
+                <span>3. Kéo ước tính số điện tiêu thụ/tháng:</span>
+                <span class="text-amber-300 font-extrabold text-sm"><span id="calc-kwh-val">40</span> kWh × 3.500đ = <span id="calc-elec-total">140.000đ</span></span>
+              </div>
+              <input type="range" id="calc-kwh-slider" min="15" max="100" step="5" value="40" oninput="updateCalculator()" class="w-full h-2 bg-white/20 rounded-lg appearance-none cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-teal-200/80 mt-1">
+                <span>15 kWh (ít dùng)</span>
+                <span>40–50 kWh (trung bình)</span>
+                <span>100 kWh (dùng nhiều)</span>
+              </div>
+            </div>
+
+            <!-- Kết quả tổng hợp -->
+            <div class="bg-white/10 border border-white/20 rounded-xl p-4 space-y-2 mt-2">
+              <div class="flex justify-between text-xs text-teal-100">
+                <span>Nước + Giặt chung + Phí dịch vụ:</span>
+                <span class="font-bold text-emerald-300">0đ (FREE 100%)</span>
+              </div>
+              <div class="flex justify-between items-baseline pt-2 border-t border-white/15">
+                <span class="text-sm font-bold">Tổng dự toán hàng tháng:</span>
+                <span id="calc-monthly-total" class="text-2xl sm:text-3xl font-extrabold text-amber-300">2.140.000đ</span>
+              </div>
+              <div class="flex justify-between text-xs text-teal-100">
+                <span>Tiền cọc hợp đồng (01 tháng tiền phòng):</span>
+                <span id="calc-deposit-total" class="font-bold text-white">1.900.000đ</span>
+              </div>
+            </div>
+
+            <button onclick="sendCalcToZalo()" class="w-full py-3.5 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-extrabold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2">
+              <span>💬 Gửi Bảng Tính Này Cho Ms. Lan (Zalo)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. KHU VỰC VIDEO REVIEW THỰC TẾ (#video-thuc-te) -->
+  <section id="video-thuc-te" class="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-3 py-1 rounded-full mb-2">Trải nghiệm chân thực</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Video Review Thực Tế Tại Cali House</h2>
+        <p class="text-slate-600 mt-1 text-sm sm:text-base">Tối ưu tải trang dưới 0.2 giây: chỉ phát video khi bạn bấm chọn.</p>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-6 items-start">
+      <!-- Trình phát chính -->
+      <div class="lg:col-span-8 bg-slate-950 rounded-2xl overflow-hidden shadow-xl border border-slate-800">
+        <div id="video-player-stage" class="relative aspect-video bg-slate-900 flex items-center justify-center">
+          <!-- Ảnh bìa tĩnh ban đầu, chỉ load iframe/video khi bấm -->
+          <img id="video-poster-img"
+            src="https://lh3.googleusercontent.com/d/1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd=w1200"
+            onerror="handleMediaError(this, '01-Cali-House-Ra-Mat.png')"
+            alt="Video Cali House"
+            class="w-full h-full object-cover opacity-80"
+          />
+          <button onclick="playCurrentVideo()" class="absolute inset-0 flex flex-col items-center justify-center bg-slate-950/35 hover:bg-slate-950/20 transition group">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-accent-600 group-hover:scale-110 transition flex items-center justify-center text-white shadow-2xl">
+              <svg class="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <span class="mt-3 px-4 py-1.5 rounded-full bg-slate-950/80 text-white text-xs sm:text-sm font-bold">Bấm để phát video thực tế</span>
+          </button>
+        </div>
+        <div class="p-4 sm:p-5 bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="text-xs text-amber-400 font-bold uppercase" id="video-active-badge">Đang chọn phát</div>
+            <h3 id="video-active-title" class="text-base sm:text-lg font-bold">1. Room Tour Toàn Cảnh Cali House 26s</h3>
+          </div>
+          <a href="#dat-lich" class="shrink-0 px-4 py-2 rounded-xl bg-accent-500 hover:bg-accent-600 text-white text-xs sm:text-sm font-bold text-center transition">
+            Đặt lịch xem trực tiếp →
+          </a>
+        </div>
+      </div>
+
+      <!-- Danh sách phát 5 video -->
+      <div class="lg:col-span-4 space-y-2.5" id="video-playlist"></div>
+    </div>
+  </section>
+
+  <!-- 6. THƯ VIỆN HÌNH ẢNH THỰC TẾ (#thu-vien) -->
+  <section id="thu-vien" class="py-14 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full mb-2">100% Ảnh thật tại 15 Tô Hiệu</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Thư Viện 20 Hình Ảnh Thực Tế</h2>
+          <p class="text-slate-600 mt-1 text-sm">Bấm vào từng ảnh để phóng to rõ nét (Lightbox).</p>
+        </div>
+      </div>
+
+      <!-- Bộ lọc danh mục ảnh -->
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-6">
+        <button onclick="setGalleryFilter('all')" data-gfilter="all" class="gallery-filter-btn px-4 py-2 rounded-full text-sm font-bold bg-brand-900 text-white whitespace-nowrap transition">Tất cả (20)</button>
+        <button onclick="setGalleryFilter('lobby')" data-gfilter="lobby" class="gallery-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition">Sảnh tiếp đón &amp; Lễ tân</button>
+        <button onclick="setGalleryFilter('room')" data-gfilter="room" class="gallery-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition">Phòng ở &amp; Tiện ích tầng</button>
+        <button onclick="setGalleryFilter('exterior')" data-gfilter="exterior" class="gallery-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition">Mặt tiền, Vân tay &amp; Sân thượng</button>
+      </div>
+
+      <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- 7. KẾT CẤU TÒA NHÀ, NỘI THẤT, NỘI QUY & AN NINH (#tien-ich) -->
+  <section id="tien-ich" class="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-3 py-1 rounded-full mb-2">Phụ huynh an tâm 100%</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Kết Cấu Tòa Nhà, Nội Thất &amp; Nội Quy Văn Minh</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Kết cấu & An ninh -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 flex items-center justify-center text-xl mb-4">🏢</div>
+        <h3 class="text-lg font-extrabold text-slate-900 mb-3">Kết Cấu &amp; An Ninh 3 Lớp</h3>
+        <ul class="space-y-2.5 text-sm text-slate-600">
+          <li>• <strong>1 Hầm 5 Lầu + Thang máy</strong> tốc độ cao di chuyển nhẹ nhàng.</li>
+          <li>• <strong>Hầm giữ xe rộng rãi</strong> có <strong>bảo vệ túc trực 24/7</strong>.</li>
+          <li>• <strong>Khóa vân tay hiện đại</strong> ở cổng ra vào, giờ giấc tự do.</li>
+          <li>• Mỗi tầng có sẵn <strong>2 máy giặt miễn phí</strong> + <strong>sân phơi ban công từng tầng</strong>.</li>
+          <li>• <strong>Thang thoát hiểm</strong> đạt chuẩn an toàn PCCC.</li>
+        </ul>
+      </div>
+
+      <!-- Nội thất đầy đủ -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center text-xl mb-4">🛏️</div>
+        <h3 class="text-lg font-extrabold text-slate-900 mb-3">Full Nội Thất — Xách Vali Vào Ở</h3>
+        <ul class="space-y-2.5 text-sm text-slate-600">
+          <li>• Máy lạnh, quạt máy, tủ lạnh, máy nước nóng lạnh.</li>
+          <li>• Giường, nệm êm, chăn ga sạch sẽ.</li>
+          <li>• <strong>Rèm che riêng tư từng giường</strong> tạo không gian kín đáo.</li>
+          <li>• Bàn học, giá sách, tủ đồ cá nhân có khóa riêng an toàn.</li>
+          <li>• Không tốn tiền sắm đồ ban đầu.</li>
+        </ul>
+      </div>
+
+      <!-- Chính sách & Nội quy -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-xl mb-4">📜</div>
+        <h3 class="text-lg font-extrabold text-slate-900 mb-3">Chính Sách &amp; Nội Quy Văn Minh</h3>
+        <ul class="space-y-2.5 text-sm text-slate-600">
+          <li>• <strong>Phân chia Nam / Nữ:</strong> Tách biệt <strong>THEO TỪNG PHÒNG</strong> riêng biệt (<strong>KHÔNG nhận couple</strong>).</li>
+          <li>• <strong>Khách có Xe điện:</strong> <span class="text-emerald-700 font-bold">CÓ HỖ TRỢ</span> (khu vực để xe hầm an toàn).</li>
+          <li>• <strong>Khách có Thú cưng:</strong> <span class="text-rose-600 font-bold">KHÔNG</span>.</li>
+          <li>• <strong>Khách có Trẻ em:</strong> <span class="text-rose-600 font-bold">KHÔNG</span>.</li>
+          <li>• Môi trường sinh viên văn minh, yên tĩnh học tập &amp; nghỉ ngơi.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- FAQ Accordion tối ưu chốt sale -->
+    <div class="mt-10 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+      <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-4">❓ Câu Hỏi Thường Gặp (Giải Đáp Nhanh)</h3>
+      <div class="space-y-2.5" id="faq-list">
+        <details class="group rounded-xl border border-slate-200 p-4 open:bg-slate-50">
+          <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer flex items-center justify-between">
+            <span>1. Giường trên và giường dưới giá có khác nhau không?</span>
+            <span class="text-brand-700 group-open:rotate-180 transition">▼</span>
+          </summary>
+          <p class="mt-2 text-sm text-slate-600">Không ạ. Tại Cali House, <strong>giường trên và giường dưới ĐỒNG GIÁ</strong> (1,7tr hoặc 1,9tr cho phòng 4 người; 2,7tr cho phòng 2 người), mỗi giường đều có rèm che riêng tư và tủ khóa cá nhân.</p>
+        </details>
+        <details class="group rounded-xl border border-slate-200 p-4 open:bg-slate-50">
+          <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer flex items-center justify-between">
+            <span>2. Đi học về muộn hoặc đi làm thêm có bị khóa cổng không?</span>
+            <span class="text-brand-700 group-open:rotate-180 transition">▼</span>
+          </summary>
+          <p class="mt-2 text-sm text-slate-600">Giờ giấc hoàn toàn tự do 24/24 bằng <strong>khóa vân tay chính chủ</strong> và có <strong>bảo vệ túc trực 24/7</strong> tại hầm giữ xe nên rất an toàn khi về khuya.</p>
+        </details>
+        <details class="group rounded-xl border border-slate-200 p-4 open:bg-slate-50">
+          <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer flex items-center justify-between">
+            <span>3. Sinh viên đi xe đạp điện / xe máy điện có gửi và sạc được không?</span>
+            <span class="text-brand-700 group-open:rotate-180 transition">▼</span>
+          </summary>
+          <p class="mt-2 text-sm text-slate-600"><strong>CÓ HỖ TRỢ</strong> ạ! Hầm giữ xe rộng rãi có khu vực riêng an toàn cho xe điện và bảo vệ giám sát 24/7. Phí giữ xe hầm chỉ 100.000đ/xe/tháng.</p>
+        </details>
+        <details class="group rounded-xl border border-slate-200 p-4 open:bg-slate-50">
+          <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer flex items-center justify-between">
+            <span>4. Nhóm bạn thân 2 người hoặc 4 người muốn thuê chung nguyên phòng được không?</span>
+            <span class="text-brand-700 group-open:rotate-180 transition">▼</span>
+          </summary>
+          <p class="mt-2 text-sm text-slate-600">Rất phù hợp ạ! Hiện <strong>Phòng 502 đang trống nguyên phòng 4 giường</strong> (có thể linh hoạt thuê làm phòng 2 người cho nhóm bạn thân từ 01/01/2027, nhận cọc giữ chỗ ngay với Ms. Lan 0962 997 188).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. BẢN ĐỒ GOOGLE MAPS & FORM ĐẶT LỊCH XEM PHÒNG (#vi-tri, #dat-lich) -->
+  <section id="vi-tri" class="py-14 bg-slate-100 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Map & Khoảng cách 6 trường ĐH -->
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-700 bg-brand-100 px-3 py-1 rounded-full mb-2">Vị trí đắc địa Làng ĐHQG</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">15 Tô Hiệu, P. Đông Hòa, TP. Hồ Chí Minh</h2>
+            <p class="text-slate-600 mt-1 text-sm">Di chuyển tới 6 trường Đại học lớn chỉ từ 3–6 phút:</p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+            <div class="bg-white rounded-xl p-3 border border-slate-200 font-semibold text-slate-800">🎓 ĐH Quốc Tế (IU) <span class="block text-brand-700 text-xs mt-0.5">~3–5 phút</span></div>
+            <div class="bg-white rounded-xl p-3 border border-slate-200 font-semibold text-slate-800">🎓 ĐH Bách Khoa <span class="block text-brand-700 text-xs mt-0.5">~4–6 phút</span></div>
+            <div class="bg-white rounded-xl p-3 border border-slate-200 font-semibold text-slate-800">🎓 ĐH KHTN <span class="block text-brand-700 text-xs mt-0.5">~4–6 phút</span></div>
+            <div class="bg-white rounded-xl p-3 border border-slate-200 font-semibold text-slate-800">🎓 ĐH CNTT (UIT) <span class="block text-brand-700 text-xs mt-0.5">~4–6 phút</span></div>
+            <div class="bg-white rounded-xl p-3 border border-slate-200 font-semibold text-slate-800">🎓 ĐH Kinh Tế - Luật (UEL) <span class="block text-brand-700 text-xs mt-0.5">~5–6 phút</span></div>
+            <div class="bg-white rounded-xl p-3 border border-slate-200 font-semibold text-slate-800">🎓 ĐH KHXH&amp;NV <span class="block text-brand-700 text-xs mt-0.5">~4–6 phút</span></div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-slate-300 shadow-md bg-white h-80 sm:h-96">
+            <iframe
+              title="Bản đồ Cali House 15 Tô Hiệu, Đông Hòa, Dĩ An"
+              src="https://maps.google.com/maps?q=15%20T%C3%B4%20Hi%E1%BB%87u,%20%C4%90%C3%B4ng%20H%C3%B2a,%20D%C4%A9%20An&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Form đặt lịch xem phòng -->
+        <div id="dat-lich" class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-xl">
+          <div class="inline-flex items-center gap-2 bg-emerald-50 text-emerald-800 px-3 py-1 rounded-full text-xs font-bold mb-3">
+            <span>📅 ĐẶT LỊCH XEM PHÒNG CHÍNH CHỦ</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Hẹn Xem Phòng Với Ms. Lan</h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1 mb-5">Điền nhanh thông tin, hệ thống sẽ tự động sao chép &amp; mở Zalo <strong>Ms. Lan Chủ nhà (0962 997 188)</strong> để bạn gửi ngay.</p>
+
+          <form onsubmit="submitBookingForm(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Họ và tên sinh viên / Phụ huynh *</label>
+              <input type="text" id="bk-name" required placeholder="VD: Nguyễn Minh Anh" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600" />
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Số điện thoại / Zalo *</label>
+                <input type="tel" id="bk-phone" required placeholder="09xx xxx xxx" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Giới tính / Nhu cầu *</label>
+                <select id="bk-gender" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-brand-600">
+                  <option value="Nam">Giường Nam</option>
+                  <option value="Nữ">Giường Nữ</option>
+                  <option value="Nguyên phòng">Thuê nguyên phòng</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Phòng quan tâm</label>
+              <select id="bk-room" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-brand-600"></select>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Ngày dự kiến xem phòng</label>
+                <input type="date" id="bk-date" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Có đi xe điện không?</label>
+                <select id="bk-ev" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600">
+                  <option value="Không">Không / Xe máy</option>
+                  <option value="Có xe điện">Có xe điện</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-accent-600 hover:bg-accent-700 text-white font-extrabold text-sm sm:text-base shadow-lg transition">
+              📲 Gửi Lịch Hẹn Qua Zalo Ms. Lan (0962 997 188)
+            </button>
+          </form>
+
+          <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+            <span>Hoặc gọi trực tiếp chính chủ:</span>
+            <a href="tel:0962997188" class="font-extrabold text-brand-900 hover:underline">📞 0962 997 188 (Ms. Lan)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER CHÍNH CHỦ -->
+  <footer class="bg-slate-950 text-slate-300 py-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div>
+        <div class="font-extrabold text-white text-lg">CALI HOUSE - NGÔI NHÀ SINH VIÊN</div>
+        <p class="text-sm text-amber-300 italic mt-1">"Về Cali House Là Về Nhà"</p>
+        <p class="text-xs text-slate-400 mt-3 leading-relaxed">
+          📍 Địa chỉ: 15 Tô Hiệu, P. Đông Hòa, TP. Hồ Chí Minh (Sát Làng Đại Học Quốc Gia TP.HCM).
+        </p>
+      </div>
+      <div>
+        <div class="font-bold text-white text-sm mb-2">Liên hệ chính chủ duy nhất</div>
+        <ul class="space-y-2 text-sm">
+          <li>👤 Chủ nhà: <strong class="text-white">Ms. Lan Chủ nhà</strong></li>
+          <li>📞 Hotline: <a href="tel:0962997188" class="text-amber-300 font-bold hover:underline">0962 997 188</a></li>
+          <li>💬 Zalo: <a href="https://zalo.me/0962997188" target="_blank" rel="noopener" class="text-blue-400 font-bold hover:underline">https://zalo.me/0962997188</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-bold text-white text-sm mb-2">Quản trị dành cho Chủ nhà</div>
+        <button onclick="openPinModal()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold border border-slate-700 transition">
+          🔐 Đăng nhập Bảng Quản Trị (Ms. Lan)
+        </button>
+        <p class="text-[11px] text-slate-500 mt-3">© 2026–2027 Cali House. Phiên bản Single-File tối ưu GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NÚT NỔI DESKTOP & STICKY BOTTOM BAR MOBILE (100% Ms. Lan) -->
+  <div class="hidden md:flex fixed bottom-6 right-6 z-40 flex-col gap-3">
+    <a href="https://zalo.me/0962997188" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-3 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-xl transition hover:scale-105">
+      <span>💬 Chat Zalo Ms. Lan</span>
+    </a>
+    <a href="tel:0962997188" class="flex items-center gap-2 px-4 py-3 rounded-full bg-accent-600 hover:bg-accent-700 text-white font-bold text-sm shadow-xl transition hover:scale-105">
+      <span>📞 Gọi 0962 997 188</span>
+    </a>
+  </div>
+
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-slate-200 px-3 py-2.5 grid grid-cols-2 gap-2.5 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
+    <a href="tel:0962997188" class="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-brand-900 text-white font-bold text-sm">
+      <span>📞 Gọi Ms. Lan</span>
+    </a>
+    <a href="https://zalo.me/0962997188" target="_blank" rel="noopener" class="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-blue-600 text-white font-bold text-sm">
+      <span>💬 Zalo Giữ Chỗ</span>
+    </a>
+  </div>
+
+  <!-- LIGHTBOX PHÓNG TO ẢNH -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-slate-950/92 backdrop-blur-sm flex items-center justify-center p-4">
+    <button onclick="closeLightbox()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl font-bold flex items-center justify-center">✕</button>
+    <button onclick="navigateLightbox(-1)" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl font-bold flex items-center justify-center">‹</button>
+    <div class="max-w-4xl w-full text-center">
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] mx-auto rounded-xl object-contain shadow-2xl" />
+      <p id="lightbox-caption" class="text-white font-semibold text-sm sm:text-base mt-3"></p>
+      <p id="lightbox-counter" class="text-slate-400 text-xs mt-1"></p>
+    </div>
+    <button onclick="navigateLightbox(1)" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl font-bold flex items-center justify-center">›</button>
+  </div>
+
+  <!-- MODAL NHẬP MÃ PIN CHỦ NHÀ -->
+  <div id="pin-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-lg font-extrabold text-slate-900">🔐 Xác Thực Chủ Nhà</h3>
+        <button onclick="closePinModal()" class="text-slate-400 hover:text-slate-700 font-bold">✕</button>
+      </div>
+      <p class="text-xs text-slate-600 mb-4">Nhập Mã PIN bảo mật của <strong>Ms. Lan Chủ nhà</strong> để mở Bảng Quản Trị (Mặc định: <code class="bg-slate-100 px-1.5 py-0.5 rounded">1509</code>).</p>
+      <form onsubmit="verifyPin(event)" class="space-y-3">
+        <input type="password" id="pin-input" inputmode="numeric" maxlength="10" required placeholder="Nhập mã PIN..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center text-lg font-extrabold tracking-widest focus:outline-none focus:ring-2 focus:ring-brand-600" />
+        <p id="pin-error" class="hidden text-xs text-rose-600 font-semibold text-center">Mã PIN chưa đúng. Vui lòng thử lại!</p>
+        <button type="submit" class="w-full py-3 rounded-xl bg-brand-900 hover:bg-brand-800 text-white font-bold text-sm transition">Mở Bảng Quản Trị</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL BẢNG QUẢN TRỊ CHỦ NHÀ (3 TABS + XUẤT BẢN 1 CHẠM) -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden">
+      <!-- Admin Header -->
+      <div class="bg-brand-900 text-white px-5 py-4 flex items-center justify-between">
+        <div>
+          <h3 class="font-extrabold text-base sm:text-lg">⚙️ Bảng Quản Trị Chủ Nhà — Ms. Lan</h3>
+          <p class="text-xs text-teal-200">Cập nhật phòng trống, bảng giá &amp; xuất bản 1 chạm lên GitHub Pages</p>
+        </div>
+        <button onclick="closeAdminModal()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center font-bold">✕</button>
+      </div>
+
+      <!-- Admin Tabs -->
+      <div class="flex border-b border-slate-200 bg-slate-50 px-4 gap-2 overflow-x-auto no-scrollbar">
+        <button onclick="switchAdminTab('rooms')" id="atab-rooms" class="admin-tab-btn py-3 px-4 text-xs sm:text-sm font-bold border-b-2 border-brand-900 text-brand-900 whitespace-nowrap">1. Quản lý Phòng Trống</button>
+        <button onclick="switchAdminTab('settings')" id="atab-settings" class="admin-tab-btn py-3 px-4 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-slate-600 whitespace-nowrap">2. Bảng Giá, Thông Báo &amp; PIN</button>
+        <button onclick="switchAdminTab('marketing')" id="atab-marketing" class="admin-tab-btn py-3 px-4 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-slate-600 whitespace-nowrap">3. Tạo Tin Đăng Facebook/Zalo</button>
+      </div>
+
+      <!-- Admin Body -->
+      <div class="p-5 overflow-y-auto flex-1 space-y-6">
+        <!-- TAB 1: QUẢN LÝ PHÒNG TRỐNG -->
+        <div id="apane-rooms" class="space-y-5">
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
+            <h4 class="font-bold text-sm text-slate-900 mb-3" id="room-form-title">➕ Thêm phòng trống mới</h4>
+            <form onsubmit="saveAdminRoom(event)" class="grid sm:grid-cols-3 gap-3">
+              <input type="hidden" id="ar-edit-id" value="" />
+              <input type="text" id="ar-code" required placeholder="Tên phòng (VD: Phòng 302)" class="px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+              <select id="ar-gender" class="px-3 py-2 rounded-lg border border-slate-300 text-sm font-semibold">
+                <option value="nam">Giường Nam</option>
+                <option value="nu">Giường Nữ</option>
+                <option value="all">Nguyên phòng / Nhóm bạn</option>
+              </select>
+              <input type="text" id="ar-slots" required placeholder="VD: Còn 01 giường Nam" class="px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+              <input type="text" id="ar-status" required placeholder="VD: Vào ở ngay" class="px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+              <input type="text" id="ar-price" required placeholder="VD: 1,7tr – 1,9tr/tháng" class="px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+              <div class="flex items-center gap-2 px-2">
+                <input type="checkbox" id="ar-highlight" class="w-4 h-4 accent-accent-600" />
+                <label for="ar-highlight" class="text-xs font-bold text-slate-700">Gắn nhãn Nổi bật</label>
+              </div>
+              <input type="text" id="ar-note" placeholder="Ghi chú ngắn (tùy chọn)" class="sm:col-span-2 px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+              <div class="flex gap-2">
+                <button type="submit" class="flex-1 py-2 rounded-lg bg-brand-900 hover:bg-brand-800 text-white text-xs font-bold">Lưu phòng</button>
+                <button type="button" onclick="resetAdminRoomForm()" class="px-3 py-2 rounded-lg bg-slate-200 text-slate-700 text-xs font-bold">Hủy</button>
+              </div>
+            </form>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-sm text-slate-900 mb-2">Danh sách phòng đang hiển thị</h4>
+            <div id="admin-rooms-list" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <!-- TAB 2: CẬP NHẬT BẢNG GIÁ, THÔNG BÁO & ĐỔI PIN -->
+        <div id="apane-settings" class="hidden space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-slate-700 mb-1">Dòng thông báo trên cùng trang:</label>
+              <input type="text" id="as-announcement" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-slate-700 mb-1">Thông báo bổ sung / Khuyến mãi mới (để trống nếu ẩn):</label>
+              <input type="text" id="as-extra" placeholder="VD: Ưu đãi giảm 200k tháng đầu cho sinh viên nhập học sớm..." class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Giá Phòng 4 người - Cửa sổ hành lang (VNĐ):</label>
+              <input type="number" id="as-p4c" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Giá Phòng 4 người - Cửa sổ trời (VNĐ):</label>
+              <input type="number" id="as-p4s" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Giá Phòng 2 người - Cửa sổ trời (VNĐ):</label>
+              <input type="number" id="as-p2s" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Giá điện (VNĐ / kWh):</label>
+              <input type="number" id="as-elec" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Phí giữ xe hầm (VNĐ / tháng):</label>
+              <input type="number" id="as-park" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Đổi Mã PIN bảo mật:</label>
+              <input type="text" id="as-pin" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-bold" />
+            </div>
+          </div>
+          <button onclick="saveAdminSettings()" class="px-5 py-2.5 rounded-xl bg-brand-900 hover:bg-brand-800 text-white text-sm font-bold">💾 Lưu Thay Đổi Cài Đặt</button>
+        </div>
+
+        <!-- TAB 3: TRỢ LÝ TẠO TIN ĐĂNG FACEBOOK / ZALO -->
+        <div id="apane-marketing" class="hidden space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="font-bold text-sm text-slate-900">📣 Mẫu bài đăng tuyển khách tự động từ quỹ phòng hiện tại</h4>
+            <button onclick="copyMarketingPost()" class="px-4 py-2 rounded-xl bg-accent-600 hover:bg-accent-700 text-white text-xs font-bold">📋 Copy Bài Đăng 1 Chạm</button>
+          </div>
+          <textarea id="marketing-post-box" rows="12" readonly class="w-full p-3.5 rounded-xl bg-slate-50 border border-slate-300 text-xs sm:text-sm font-mono text-slate-800"></textarea>
+        </div>
+      </div>
+
+      <!-- Admin Footer: Xuất bản 1 chạm GitHub Pages -->
+      <div class="bg-slate-100 border-t border-slate-200 px-5 py-4 space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <button onclick="downloadUpdatedHtml()" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-md transition flex items-center justify-center gap-2">
+            <span>⬇️ Tải File index.html Đã Cập Nhật</span>
+          </button>
+          <div class="flex items-center gap-2 flex-1 max-w-md">
+            <input type="text" id="gh-username" value="nguyenduyanh1323-dot" oninput="updateGhUploadLink()" placeholder="Username GitHub" class="w-40 px-3 py-2 rounded-lg border border-slate-300 text-xs font-semibold bg-white" />
+            <input type="text" id="gh-upload-url" readonly class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-xs bg-slate-50 text-slate-600" />
+            <button onclick="copyGhLink()" class="px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold shrink-0">Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST THÔNG BÁO -->
+  <div id="toast" class="fixed bottom-20 md:bottom-8 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white px-5 py-3 rounded-full shadow-2xl text-xs sm:text-sm font-semibold toast-enter"></div>
+
+  <script>
+    // =========================================================
+    // 1. DỮ LIỆU MEDIA THỰC TẾ 100% (20 ẢNH + 5 VIDEO)
+    // =========================================================
+    const GALLERY_IMAGES = [
+      { file: "01-Cali-House-Ra-Mat.png", id: "1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd", cat: "exterior", caption: "Toàn cảnh mặt tiền Cali House 15 Tô Hiệu trời xanh" },
+      { file: "Cali-House-Bai-Ra-Mat-1080x1080.png", id: "1mzvg9tgBdlKmoNH71f9wjD3V2dk3zzyf", cat: "exterior", caption: "Cali House - Ngôi Nhà Sinh Viên sát Làng ĐHQG" },
+      { file: "20260813_092810.jpg", id: "1o-vZAzd1qshueopgbnV7p1vqxOHvlMxs", cat: "exterior", caption: "Hệ thống khóa vân tay cổng ra vào thông minh" },
+      { file: "20260813_095924.jpg", id: "1wopBa45cB-kDN9rZ9PW7lwR1F9fu8amA", cat: "exterior", caption: "Sân thượng rộng rãi đón nắng gió tự nhiên, tầm nhìn thoáng" },
+      { file: "20260813_095912.jpg", id: "1l8ZcKB_I8SgLOaSRaHbU-HXULfDpqbHu", cat: "exterior", caption: "Khu vực sân thượng & phơi đồ thoáng gió trên tầng cao" },
+      { file: "20260813_095030.jpg", id: "1JAimhdJM7HnGJQ52BhjLtbwOfwm5DbA6", cat: "exterior", caption: "Không gian sân thượng sạch sẽ, thông thoáng trên lầu" },
+      { file: "20260813_095037.jpg", id: "1F3n3dDFMQh3kAT_Ujl4kQ71sZs1dYtB8", cat: "exterior", caption: "Một góc sân thượng & ban công đón ánh sáng tự nhiên" },
+      { file: "20260813_094807.jpg", id: "1mpEAoKIP2F0lZwxYDHzcM3m5eKfO1X4b", cat: "room", caption: "Không gian phòng mới tinh tươm sẵn sàng đón sinh viên vào ở ngay" },
+      { file: "20260813_110152.jpg", id: "1k1y_G9u-5vu0afJgKxeORXox_gjlYKYz", cat: "room", caption: "Bàn tiếp khách & khu vực trao đổi thoáng mát ngoài ban công" },
+      { file: "20260813_105857.jpg", id: "1hDSRC6eMjtRQz2Ie2zK2085nTVtxWIZk", cat: "lobby", caption: 'Khu vực phòng khách tầng trệt với khẩu hiệu "Về Cali House Là Về Nhà"' },
+      { file: "20260813_105943.jpg", id: "1FJasShXiswd-EaO_hmNFSVC7gzPsP1xe", cat: "lobby", caption: "Kệ sách & không gian trưng bày tại khu vực lễ tân tầng trệt" },
+      { file: "20260813_105847.jpg", id: "1NtjdphC2GznRc821KOfBhrLbOgEf67dx", cat: "exterior", caption: "Mặt tiền cổng ra vào nhìn từ khuôn viên phía trong tòa nhà" },
+      { file: "20260813_105843.jpg", id: "14e2b8fxoerw3yMKZZA8VjZc8U0t-XWVO", cat: "lobby", caption: "Sân trước thông thoáng nhìn từ sảnh tầng trệt ra cổng" },
+      { file: "20260813_105752.jpg", id: "1ql-ECquNK-3dXsxXsLz-QPMnhqjyDOZp", cat: "lobby", caption: "Góc giá sách và không gian sinh hoạt chung tại phòng lễ tân" },
+      { file: "20260813_105724.jpg", id: "18L3vd1l-bTQMi77m30SvDSJnk1VRY5QW", cat: "lobby", caption: "Khu vực bàn làm việc và đón tiếp sinh viên tại sảnh chính lễ tân" },
+      { file: "20260813_105835.jpg", id: "1zy6BqR2BOoIUiz5UB8wDUvjkENBZNo3K", cat: "room", caption: "Bàn uống nước & tiếp khách gọn gàng tại khu vực hành lang" },
+      { file: "20260813_100444.jpg", id: "1r9oovrd2Do02EXgz1-x6Rso4xfGtdGU0", cat: "lobby", caption: "Một góc không gian phòng khách & khu vực tiếp đón tầng trệt" },
+      { file: "20260813_100524.jpg", id: "1uJBK_z1JjNll7Tcct1Ai145mAJLqFR5H", cat: "lobby", caption: 'Không gian sảnh tiếp đón "Về Cali House Là Về Nhà"' },
+      { file: "20260813_100502.jpg", id: "18FEYJF4pNXRBqqryb6YHT_ezk_NY7VQm", cat: "lobby", caption: "Góc nhìn từ bên trong sảnh hướng ra cổng trước tòa nhà" },
+      { file: "20260813_100615.jpg", id: "1-Md2r9_BmgS5h1S42kSma5Iut4qKKPyT", cat: "lobby", caption: "Một góc kệ sách gọn gàng tại phòng lễ tân Cali House" }
+    ];
+
+    const VIDEOS_LIST = [
+      { title: "1. Room Tour Toàn Cảnh Cali House 26s", file: "Cali-House-Reel-Ra-Mat-Giong-Nam.mp4", id: "1Zau7xRZGEsrn3X2Xu9hXt8XHhLg10HDH", thumbFile: "01-Cali-House-Ra-Mat.png", thumbId: "1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd", duration: "0:26" },
+      { title: "2. Phòng Ở & Giường Kín Đáo Riêng Tư", file: "20260813_101327.mp4", id: "1NkLnrNWpEv3OfZdDsfPOy-RCQ3hcquz_", thumbFile: "20260813_094807.jpg", thumbId: "1mpEAoKIP2F0lZwxYDHzcM3m5eKfO1X4b", duration: "Video thực tế" },
+      { title: "3. Góc Bếp Gọn Gàng & Tiện Nghi Sinh Hoạt", file: "Cali-House-Reel-15-08-Goc-Bep.mp4", id: "1KMQU4hpO5sdVBUEmXmTFv-kdze0-QSGn", thumbFile: "20260813_105835.jpg", thumbId: "1zy6BqR2BOoIUiz5UB8wDUvjkENBZNo3K", duration: "Video thực tế" },
+      { title: "4. Thang Máy & Hành Lang Thoáng Sạch", file: "20260813_101300.mp4", id: "1j65ifkf3-izGWP1KcPQwYceYTFmuBoFB", thumbFile: "20260813_110152.jpg", thumbId: "1k1y_G9u-5vu0afJgKxeORXox_gjlYKYz", duration: "Video thực tế" },
+      { title: "5. Lối Dốc Hầm Giữ Xe & Trạm Sạc Xe Điện", file: "20260813_110609.mp4", id: "1arjo5TqMI3_KgE5J_T2zeCNEGghQONzr", thumbFile: "20260813_092810.jpg", thumbId: "1o-vZAzd1qshueopgbnV7p1vqxOHvlMxs", duration: "Video thực tế" }
+    ];
+
+    const ZALO_URL = "https://zalo.me/0962997188";
+    const HOST_NAME = "Ms. Lan Chủ nhà";
+    const HOST_PHONE = "0962 997 188";
+    const STORAGE_KEY = "cali_house_config_v01";
+
+    let appConfig = {};
+    let LIVE_ROOMS_DATA = [];
+    let currentRoomFilter = "all";
+    let currentGalleryFilter = "all";
+    let currentLightboxIdx = 0;
+    let activeVideoIdx = 0;
+    let calcHasParking = true;
+    const offlineFileMap = {}; // Map ten-file -> ObjectURL khi chọn thư mục offline
+
+    // =========================================================
+    // 2. KHỞI TẠO & ĐỌC CẤU HÌNH
+    // =========================================================
+    function initConfig() {
+      const embeddedRaw = document.getElementById("cali-house-config").textContent.trim();
+      const embedded = JSON.parse(embeddedRaw);
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        appConfig = saved ? JSON.parse(saved) : embedded;
+      } catch (e) {
+        appConfig = embedded;
+      }
+      LIVE_ROOMS_DATA = appConfig.rooms || [];
+    }
+
+    function saveConfigLocal() {
+      appConfig.rooms = LIVE_ROOMS_DATA;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appConfig));
+      } catch (e) {}
+    }
+
+    function formatVND(num) {
+      return Number(num).toLocaleString("vi-VN") + "đ";
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add("hidden"), 3500);
+    }
+
+    function copyAndOpenZalo(message) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(message).catch(() => {});
+      }
+      showToast("✅ Đã sao chép tin nhắn! Đang mở Zalo Ms. Lan (0962 997 188)...");
+      setTimeout(() => {
+        window.open(ZALO_URL, "_blank", "noopener");
+      }, 450);
+    }
+
+    // =========================================================
+    // 3. XỬ LÝ MEDIA DRIVE + FALLBACK CỤC BỘ + THƯ MỤC OFFLINE
+    // =========================================================
+    const isLocalEnv = ["localhost", "127.0.0.1", ""].includes(window.location.hostname) || window.location.protocol === "file:";
+
+    function getDriveImgUrl(id) {
+      return `https://drive.google.com/thumbnail?id=${id}&sz=w1200`;
+    }
+
+    function getImgSrc(file, id) {
+      if (offlineFileMap[file]) return offlineFileMap[file];
+      return isLocalEnv ? `./${file}` : getDriveImgUrl(id);
+    }
+
+    function handleMediaError(imgEl, filename, driveId) {
+      if (offlineFileMap[filename]) {
+        imgEl.src = offlineFileMap[filename];
+        return;
+      }
+      const step = imgEl.dataset.fallbackStep || "0";
+      if (step === "0") {
+        imgEl.dataset.fallbackStep = "1";
+        imgEl.src = isLocalEnv && driveId ? getDriveImgUrl(driveId) : `./${filename}`;
+      } else if (step === "1" && driveId) {
+        imgEl.dataset.fallbackStep = "2";
+        imgEl.src = `https://lh3.googleusercontent.com/d/${driveId}=w1200`;
+      }
+    }
+
+    function loadOfflineFolder(files) {
+      if (!files || !files.length) return;
+      let count = 0;
+      for (const f of files) {
+        offlineFileMap[f.name] = URL.createObjectURL(f);
+        count++;
+      }
+      // Cập nhật toàn bộ ảnh có data-filename trên trang
+      document.querySelectorAll("img[data-filename]").forEach((img) => {
+        const fname = img.dataset.filename;
+        if (offlineFileMap[fname]) img.src = offlineFileMap[fname];
+      });
+      renderGallery();
+      renderVideoPlaylist();
+      selectVideo(activeVideoIdx, false);
+      showToast(`📁 Đã nạp ${count} tệp từ thư mục máy tính thành công!`);
+      const st = document.getElementById("offline-status-text");
+      if (st) st.textContent = `✅ Đang dùng trực tiếp ${count} ảnh/video gốc từ máy tính.`;
+    }
+
+    // =========================================================
+    // 4. RENDER THÔNG TIN CHUNG, PHÒNG TRỐNG & ĐẶT LỊCH
+    // =========================================================
+    function renderTopAndPrices() {
+      document.getElementById("top-announcement-text").textContent = appConfig.announcement;
+      const extraBanner = document.getElementById("extra-notice-banner");
+      const extraText = document.getElementById("extra-notice-text");
+      if (appConfig.extraNotice && appConfig.extraNotice.trim()) {
+        extraText.textContent = appConfig.extraNotice.trim();
+        extraBanner.classList.remove("hidden");
+      } else {
+        extraBanner.classList.add("hidden");
+      }
+
+      const p = appConfig.prices;
+      document.getElementById("price-display-4c").textContent = formatVND(p.room4Corridor);
+      document.getElementById("price-display-4s").textContent = formatVND(p.room4Skylight);
+      document.getElementById("price-display-2s").textContent = formatVND(p.room2Skylight);
+      document.getElementById("fee-display-electric").textContent = `${formatVND(p.electricPerKwh)} / 1 kWh`;
+      document.getElementById("fee-display-parking").textContent = `${formatVND(p.parkingFee)} / xe / tháng`;
+      document.getElementById("fee-display-deposit").textContent = `0${p.depositMonths} tháng tiền phòng`;
+
+      const sel = document.getElementById("calc-room-type");
+      sel.options[0].text = `Phòng 4 người — Cửa sổ hành lang (${formatVND(p.room4Corridor)})`;
+      sel.options[1].text = `Phòng 4 người — Cửa sổ trời thoáng mát (${formatVND(p.room4Skylight)})`;
+      sel.options[2].text = `Phòng 2 người — Cửa sổ trời riêng tư (${formatVND(p.room2Skylight)})`;
+      updateCalculator();
+    }
+
+    function setRoomFilter(filter) {
+      currentRoomFilter = filter;
+      document.querySelectorAll(".room-filter-btn").forEach((btn) => {
+        const isActive = btn.dataset.filter === filter;
+        btn.className = isActive
+          ? "room-filter-btn active px-4 py-2 rounded-full text-sm font-bold bg-brand-900 text-white whitespace-nowrap transition"
+          : "room-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-brand-600 whitespace-nowrap transition";
+      });
+      renderRooms();
+    }
+
+    function renderRooms() {
+      const grid = document.getElementById("rooms-grid");
+      const filtered = LIVE_ROOMS_DATA.filter((r) => {
+        if (currentRoomFilter === "all") return true;
+        if (currentRoomFilter === "nguyen-phong") return r.type === "nguyen-phong";
+        return r.gender === currentRoomFilter;
+      });
+
+      // Cập nhật badge số phòng/vị trí trống thực tế
+      const badge = document.getElementById("live-scarcity-badge");
+      if (badge) badge.textContent = `Đang có ${LIVE_ROOMS_DATA.length} phòng trống tại 15 Tô Hiệu`;
+
+      // Cập nhật select trong form đặt lịch
+      const bkRoom = document.getElementById("bk-room");
+      if (bkRoom) {
+        bkRoom.innerHTML = LIVE_ROOMS_DATA.map(
+          (r) => `<option value="${r.code} (${r.slotsText})">${r.code} — ${r.slotsText}</option>`
+        ).join("") + `<option value="Tư vấn phòng phù hợp nhất">Nhờ Ms. Lan tư vấn thêm</option>`;
+      }
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-10 bg-white rounded-2xl border border-slate-200 text-slate-500">Hiện chưa có phòng thuộc nhóm này. Bấm "Tất cả phòng" hoặc nhắn Zalo Ms. Lan (0962 997 188) để được báo phòng sắp trống!</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((r) => {
+        const genderBadge =
+          r.gender === "nam"
+            ? `<span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold">👨 Phòng Nam</span>`
+            : r.gender === "nu"
+            ? `<span class="px-2.5 py-0.5 rounded-full bg-pink-50 text-pink-700 text-xs font-bold">👩 Phòng Nữ</span>`
+            : `<span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">🏠 Nguyên Phòng</span>`;
+
+        const borderClass = r.highlight
+          ? "border-2 border-accent-500 bg-gradient-to-b from-amber-50/60 to-white shadow-lg"
+          : "border border-slate-200 bg-white shadow-sm";
+
+        return `
+          <div class="rounded-2xl p-5 flex flex-col justify-between card-hover relative ${borderClass}">
+            ${r.highlight ? `<div class="absolute -top-3 left-4 bg-accent-600 text-white text-[11px] font-extrabold px-3 py-0.5 rounded-full shadow">⭐ NỔI BẬT • NHÓM BẠN</div>` : ""}
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3 mt-1">
+                <h3 class="text-xl font-extrabold text-slate-900">${r.code}</h3>
+                ${genderBadge}
+              </div>
+              <div class="text-sm font-bold text-brand-800 bg-brand-50 px-3 py-2 rounded-xl mb-3">
+                ${r.slotsText}
+              </div>
+              <div class="space-y-1.5 text-xs sm:text-sm text-slate-600">
+                <div>📌 Trạng thái: <strong class="${r.status.includes("ngay") ? "text-emerald-700" : "text-accent-600"}">${r.status}</strong></div>
+                <div>💰 Giá thuê: <strong class="text-slate-900">${r.priceText}</strong></div>
+                ${r.note ? `<p class="text-xs text-slate-500 pt-1 leading-relaxed">${r.note}</p>` : ""}
+              </div>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-100 flex gap-2">
+              <button onclick="reserveRoom('${r.id}')" class="flex-1 py-2.5 px-3 rounded-xl bg-accent-600 hover:bg-accent-700 text-white font-bold text-xs sm:text-sm transition">
+                Giữ Chỗ Ngay
+              </button>
+              <a href="tel:0962997188" class="px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs flex items-center justify-center transition" title="Gọi Ms. Lan">
+                📞
+              </a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function reserveRoom(roomId) {
+      const r = LIVE_ROOMS_DATA.find((x) => x.id === roomId);
+      if (!r) return;
+      const msg = `Chào Ms. Lan Chủ nhà, em muốn hỏi & đặt giữ chỗ ${r.code} (${r.slotsText} - ${r.status} - Giá ${r.priceText}) tại Cali House 15 Tô Hiệu ạ.`;
+      copyAndOpenZalo(msg);
+    }
+
+    function shareRoomSummary() {
+      const lines = LIVE_ROOMS_DATA.map((r) => `• ${r.code}: ${r.slotsText} (${r.status}) - ${r.priceText}`).join("\n");
+      const text = `🏠 CALI HOUSE - NGÔI NHÀ SINH VIÊN (15 Tô Hiệu, sát Làng ĐHQG)\n✨ 3 MIỄN PHÍ: Nước + Giặt chung + Phí dịch vụ\nDanh sách phòng trống:\n${lines}\n📞 Liên hệ Ms. Lan Chủ nhà: 0962 997 188\n🔗 Link: ${window.location.href}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+      showToast("✅ Đã sao chép thông tin phòng trống để bạn gửi cho bạn thân / ba mẹ!");
+    }
+
+    // Quiz gợi ý phòng 10 giây
+    function runRoomMatcher() {
+      const g = document.getElementById("quiz-gender").value;
+      const t = document.getElementById("quiz-timing").value;
+      const box = document.getElementById("quiz-result");
+      let match = null;
+      if (g === "group") {
+        match = LIVE_ROOMS_DATA.find((r) => r.type === "nguyen-phong") || LIVE_ROOMS_DATA[0];
+      } else {
+        match = LIVE_ROOMS_DATA.find((r) => r.gender === g && (t === "now" ? r.status.includes("ngay") : true))
+          || LIVE_ROOMS_DATA.find((r) => r.gender === g)
+          || LIVE_ROOMS_DATA[0];
+      }
+      if (!match) {
+        box.classList.add("hidden");
+        return;
+      }
+      box.classList.remove("hidden");
+      box.innerHTML = `
+        <div>
+          <span class="text-xs font-bold text-emerald-700 uppercase">🎯 Gợi ý phù hợp nhất cho bạn:</span>
+          <div class="font-extrabold text-slate-900 text-base">${match.code} — ${match.slotsText} (${match.priceText})</div>
+          <div class="text-xs text-slate-500">Trạng thái: ${match.status}</div>
+        </div>
+        <button onclick="reserveRoom('${match.id}')" class="shrink-0 px-4 py-2.5 rounded-xl bg-accent-600 hover:bg-accent-700 text-white text-xs sm:text-sm font-bold transition">
+          💬 Giữ Chỗ ${match.code} Ngay
+        </button>
+      `;
+    }
+
+    // =========================================================
+    // 5. CÔNG CỤ DỰ TOÁN CHI PHÍ HÀNG THÁNG
+    // =========================================================
+    function selectCalcRoom(key) {
+      document.getElementById("calc-room-type").value = key;
+      updateCalculator();
+      document.getElementById("calc-room-type").scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function setCalcParking(hasPark) {
+      calcHasParking = hasPark;
+      const btnNo = document.getElementById("btn-park-no");
+      const btnYes = document.getElementById("btn-park-yes");
+      if (hasPark) {
+        btnYes.className = "py-2.5 px-3 rounded-xl text-sm font-bold border-2 border-amber-400 bg-amber-400/20 text-amber-200 transition";
+        btnNo.className = "py-2.5 px-3 rounded-xl text-sm font-bold border border-white/25 bg-white/10 hover:bg-white/20 transition";
+      } else {
+        btnNo.className = "py-2.5 px-3 rounded-xl text-sm font-bold border-2 border-amber-400 bg-amber-400/20 text-amber-200 transition";
+        btnYes.className = "py-2.5 px-3 rounded-xl text-sm font-bold border border-white/25 bg-white/10 hover:bg-white/20 transition";
+      }
+      updateCalculator();
+    }
+
+    function updateCalculator() {
+      const p = appConfig.prices;
+      const roomKey = document.getElementById("calc-room-type").value;
+      const roomPrice = Number(p[roomKey] || 1900000);
+      const kwh = Number(document.getElementById("calc-kwh-slider").value);
+      const elecCost = kwh * Number(p.electricPerKwh);
+      const parkCost = calcHasParking ? Number(p.parkingFee) : 0;
+      const total = roomPrice + elecCost + parkCost;
+      const deposit = roomPrice * Number(p.depositMonths || 1);
+
+      document.getElementById("calc-kwh-val").textContent = kwh;
+      document.getElementById("calc-elec-total").textContent = formatVND(elecCost);
+      document.getElementById("calc-monthly-total").textContent = formatVND(total);
+      document.getElementById("calc-deposit-total").textContent = formatVND(deposit);
+    }
+
+    function sendCalcToZalo() {
+      const sel = document.getElementById("calc-room-type");
+      const roomText = sel.options[sel.selectedIndex].text;
+      const kwh = document.getElementById("calc-kwh-val").textContent;
+      const total = document.getElementById("calc-monthly-total").textContent;
+      const deposit = document.getElementById("calc-deposit-total").textContent;
+      const parkText = calcHasParking ? "Có gửi xe hầm (+100.000đ)" : "Không gửi xe (0đ)";
+      const msg = `Chào Ms. Lan Chủ nhà, em vừa tính thử chi phí tại Cali House 15 Tô Hiệu:\n- Loại phòng: ${roomText}\n- Gửi xe: ${parkText}\n- Điện dự kiến: ${kwh} kWh\n- Nước + Giặt + Phí dịch vụ: FREE 100%\n=> Tổng dự toán: ${total}/tháng (Cọc ${deposit}). Nhờ Ms. Lan tư vấn thêm giúp em ạ!`;
+      copyAndOpenZalo(msg);
+    }
+
+    // =========================================================
+    // 6. VIDEO REVIEW & THƯ VIỆN 20 ẢNH THỰC TẾ + LIGHTBOX
+    // =========================================================
+    function renderVideoPlaylist() {
+      const list = document.getElementById("video-playlist");
+      list.innerHTML = VIDEOS_LIST.map((v, idx) => {
+        const isActive = idx === activeVideoIdx;
+        return `
+          <button onclick="selectVideo(${idx}, true)" class="w-full text-left p-3 rounded-xl border transition flex items-center gap-3 ${isActive ? "bg-brand-50 border-brand-600 shadow-sm" : "bg-white border-slate-200 hover:border-brand-300"}">
+            <div class="w-20 h-14 rounded-lg overflow-hidden bg-slate-200 shrink-0 relative">
+              <img src="${getImgSrc(v.thumbFile, v.thumbId)}" onerror="handleMediaError(this, '${v.thumbFile}', '${v.thumbId}')" alt="${v.title}" class="w-full h-full object-cover" />
+              <span class="absolute inset-0 flex items-center justify-center bg-slate-950/30 text-white text-xs">▶</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-bold ${isActive ? "text-brand-800" : "text-slate-900"} line-clamp-2">${v.title}</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">${v.duration}</div>
+            </div>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectVideo(idx, autoPlay) {
+      activeVideoIdx = idx;
+      const v = VIDEOS_LIST[idx];
+      document.getElementById("video-active-title").textContent = v.title;
+      renderVideoPlaylist();
+      if (autoPlay) {
+        playCurrentVideo();
+      } else {
+        const stage = document.getElementById("video-player-stage");
+        stage.innerHTML = `
+          <img id="video-poster-img" src="${getImgSrc(v.thumbFile, v.thumbId)}" onerror="handleMediaError(this, '${v.thumbFile}', '${v.thumbId}')" alt="${v.title}" class="w-full h-full object-cover opacity-80" />
+          <button onclick="playCurrentVideo()" class="absolute inset-0 flex flex-col items-center justify-center bg-slate-950/35 hover:bg-slate-950/20 transition group">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-accent-600 group-hover:scale-110 transition flex items-center justify-center text-white shadow-2xl">
+              <svg class="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <span class="mt-3 px-4 py-1.5 rounded-full bg-slate-950/80 text-white text-xs sm:text-sm font-bold">Bấm để phát video thực tế</span>
+          </button>
+        `;
+      }
+    }
+
+    function playCurrentVideo() {
+      const v = VIDEOS_LIST[activeVideoIdx];
+      const stage = document.getElementById("video-player-stage");
+      if (offlineFileMap[v.file]) {
+        stage.innerHTML = `<video src="${offlineFileMap[v.file]}" controls autoplay playsinline class="w-full h-full bg-black"></video>`;
+      } else if (isLocalEnv) {
+        stage.innerHTML = `<video src="./${v.file}" controls autoplay playsinline onerror="fallbackVideoToDrive('${v.id}')" class="w-full h-full bg-black"></video>`;
+      } else {
+        fallbackVideoToDrive(v.id);
+      }
+    }
+
+    function fallbackVideoToDrive(driveId) {
+      const stage = document.getElementById("video-player-stage");
+      stage.innerHTML = `<iframe src="https://drive.google.com/file/d/${driveId}/preview" allow="autoplay" allowfullscreen class="w-full h-full border-0"></iframe>`;
+    }
+
+    function setGalleryFilter(cat) {
+      currentGalleryFilter = cat;
+      document.querySelectorAll(".gallery-filter-btn").forEach((b) => {
+        const active = b.dataset.gfilter === cat;
+        b.className = active
+          ? "gallery-filter-btn px-4 py-2 rounded-full text-sm font-bold bg-brand-900 text-white whitespace-nowrap transition"
+          : "gallery-filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap transition";
+      });
+      renderGallery();
+    }
+
+    function renderGallery() {
+      const grid = document.getElementById("gallery-grid");
+      const list = GALLERY_IMAGES.filter((img) => currentGalleryFilter === "all" || img.cat === currentGalleryFilter);
+      grid.innerHTML = list.map((img) => {
+        const globalIdx = GALLERY_IMAGES.indexOf(img);
+        return `
+          <div onclick="openLightbox(${globalIdx})" class="group cursor-pointer rounded-xl overflow-hidden border border-slate-200 bg-slate-50 shadow-sm card-hover">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-200 relative">
+              <img
+                loading="lazy"
+                data-filename="${img.file}"
+                src="${getImgSrc(img.file, img.id)}"
+                onerror="handleMediaError(this, '${img.file}', '${img.id}')"
+                alt="${img.caption}"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+              />
+            </div>
+            <div class="p-2.5 text-xs font-medium text-slate-700 line-clamp-2">${img.caption}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openLightboxByFile(filename) {
+      const idx = GALLERY_IMAGES.findIndex((x) => x.file === filename);
+      openLightbox(idx >= 0 ? idx : 0);
+    }
+
+    function openLightbox(idx) {
+      currentLightboxIdx = idx;
+      const item = GALLERY_IMAGES[idx];
+      const imgEl = document.getElementById("lightbox-img");
+      imgEl.src = getImgSrc(item.file, item.id);
+      imgEl.onerror = () => handleMediaError(imgEl, item.file, item.id);
+      document.getElementById("lightbox-caption").textContent = item.caption;
+      document.getElementById("lightbox-counter").textContent = `${idx + 1} / ${GALLERY_IMAGES.length}`;
+      document.getElementById("lightbox-modal").classList.remove("hidden");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox-modal").classList.add("hidden");
+    }
+
+    function navigateLightbox(step) {
+      const next = (currentLightboxIdx + step + GALLERY_IMAGES.length) % GALLERY_IMAGES.length;
+      openLightbox(next);
+    }
+
+    // =========================================================
+    // 7. BIỂU MẪU ĐẶT LỊCH XEM PHÒNG
+    // =========================================================
+    function submitBookingForm(e) {
+      e.preventDefault();
+      const name = document.getElementById("bk-name").value.trim();
+      const phone = document.getElementById("bk-phone").value.trim();
+      const gender = document.getElementById("bk-gender").value;
+      const room = document.getElementById("bk-room").value;
+      const date = document.getElementById("bk-date").value || "Sớm nhất có thể";
+      const ev = document.getElementById("bk-ev").value;
+
+      const msg = `Chào Ms. Lan Chủ nhà, em đăng ký lịch xem phòng tại Cali House 15 Tô Hiệu:\n- Họ tên: ${name}\n- SĐT/Zalo: ${phone}\n- Nhu cầu: ${gender}\n- Phòng quan tâm: ${room}\n- Ngày dự kiến xem: ${date}\n- Xe điện: ${ev}\nNhờ Ms. Lan xác nhận giúp em ạ!`;
+      copyAndOpenZalo(msg);
+    }
+
+    // =========================================================
+    // 8. HỆ THỐNG QUẢN TRỊ CHỦ NHÀ (MÃ PIN + XUẤT BẢN 1 CHẠM)
+    // =========================================================
+    function openPinModal() {
+      document.getElementById("pin-error").classList.add("hidden");
+      document.getElementById("pin-input").value = "";
+      document.getElementById("pin-modal").classList.remove("hidden");
+      setTimeout(() => document.getElementById("pin-input").focus(), 100);
+    }
+
+    function closePinModal() {
+      document.getElementById("pin-modal").classList.add("hidden");
+    }
+
+    function verifyPin(e) {
+      e.preventDefault();
+      const val = document.getElementById("pin-input").value.trim();
+      if (val === String(appConfig.pin || "1509")) {
+        closePinModal();
+        openAdminModal();
+      } else {
+        document.getElementById("pin-error").classList.remove("hidden");
+      }
+    }
+
+    function openAdminModal() {
+      renderAdminRooms();
+      loadAdminSettingsForm();
+      generateMarketingPost();
+      updateGhUploadLink();
+      document.getElementById("admin-modal").classList.remove("hidden");
+    }
+
+    function closeAdminModal() {
+      document.getElementById("admin-modal").classList.add("hidden");
+    }
+
+    function switchAdminTab(tab) {
+      ["rooms", "settings", "marketing"].forEach((t) => {
+        document.getElementById(`apane-${t}`).classList.toggle("hidden", t !== tab);
+        const btn = document.getElementById(`atab-${t}`);
+        btn.className =
+          t === tab
+            ? "admin-tab-btn py-3 px-4 text-xs sm:text-sm font-bold border-b-2 border-brand-900 text-brand-900 whitespace-nowrap"
+            : "admin-tab-btn py-3 px-4 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-slate-600 whitespace-nowrap";
+      });
+      if (tab === "marketing") generateMarketingPost();
+    }
+
+    function renderAdminRooms() {
+      const box = document.getElementById("admin-rooms-list");
+      if (!LIVE_ROOMS_DATA.length) {
+        box.innerHTML = `<div class="text-sm text-slate-500 py-4 text-center">Hiện không có phòng trống nào.</div>`;
+        return;
+      }
+      box.innerHTML = LIVE_ROOMS_DATA.map((r) => `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl border border-slate-200 bg-white">
+          <div>
+            <div class="font-bold text-sm text-slate-900">${r.code} • <span class="text-brand-700">${r.slotsText}</span> ${r.highlight ? '<span class="text-xs bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">Nổi bật</span>' : ''}</div>
+            <div class="text-xs text-slate-500">${r.status} | ${r.priceText}</div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="editAdminRoom('${r.id}')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold">Sửa</button>
+            <button onclick="deleteAdminRoom('${r.id}')" class="px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-bold">Đã cho thuê (Xóa)</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function saveAdminRoom(e) {
+      e.preventDefault();
+      const editId = document.getElementById("ar-edit-id").value;
+      const gender = document.getElementById("ar-gender").value;
+      const obj = {
+        id: editId || "r" + Date.now(),
+        code: document.getElementById("ar-code").value.trim(),
+        gender,
+        type: gender === "all" ? "nguyen-phong" : "giuong",
+        slotsText: document.getElementById("ar-slots").value.trim(),
+        status: document.getElementById("ar-status").value.trim(),
+        priceText: document.getElementById("ar-price").value.trim(),
+        highlight: document.getElementById("ar-highlight").checked,
+        note: document.getElementById("ar-note").value.trim()
+      };
+      if (editId) {
+        const idx = LIVE_ROOMS_DATA.findIndex((x) => x.id === editId);
+        if (idx >= 0) LIVE_ROOMS_DATA[idx] = obj;
+      } else {
+        LIVE_ROOMS_DATA.push(obj);
+      }
+      saveConfigLocal();
+      resetAdminRoomForm();
+      renderAdminRooms();
+      renderRooms();
+      showToast("✅ Đã cập nhật danh sách phòng trống!");
+    }
+
+    function editAdminRoom(id) {
+      const r = LIVE_ROOMS_DATA.find((x) => x.id === id);
+      if (!r) return;
+      document.getElementById("ar-edit-id").value = r.id;
+      document.getElementById("ar-code").value = r.code;
+      document.getElementById("ar-gender").value = r.gender;
+      document.getElementById("ar-slots").value = r.slotsText;
+      document.getElementById("ar-status").value = r.status;
+      document.getElementById("ar-price").value = r.priceText;
+      document.getElementById("ar-highlight").checked = !!r.highlight;
+      document.getElementById("ar-note").value = r.note || "";
+      document.getElementById("room-form-title").textContent = "✏️ Đang sửa: " + r.code;
+    }
+
+    function deleteAdminRoom(id) {
+      LIVE_ROOMS_DATA = LIVE_ROOMS_DATA.filter((x) => x.id !== id);
+      saveConfigLocal();
+      renderAdminRooms();
+      renderRooms();
+      showToast("🗑️ Đã xóa phòng đã cho thuê khỏi danh sách!");
+    }
+
+    function resetAdminRoomForm() {
+      document.getElementById("ar-edit-id").value = "";
+      document.getElementById("ar-code").value = "";
+      document.getElementById("ar-slots").value = "";
+      document.getElementById("ar-status").value = "";
+      document.getElementById("ar-price").value = "";
+      document.getElementById("ar-highlight").checked = false;
+      document.getElementById("ar-note").value = "";
+      document.getElementById("room-form-title").textContent = "➕ Thêm phòng trống mới";
+    }
+
+    function loadAdminSettingsForm() {
+      document.getElementById("as-announcement").value = appConfig.announcement || "";
+      document.getElementById("as-extra").value = appConfig.extraNotice || "";
+      document.getElementById("as-p4c").value = appConfig.prices.room4Corridor;
+      document.getElementById("as-p4s").value = appConfig.prices.room4Skylight;
+      document.getElementById("as-p2s").value = appConfig.prices.room2Skylight;
+      document.getElementById("as-elec").value = appConfig.prices.electricPerKwh;
+      document.getElementById("as-park").value = appConfig.prices.parkingFee;
+      document.getElementById("as-pin").value = appConfig.pin;
+    }
+
+    function saveAdminSettings() {
+      appConfig.announcement = document.getElementById("as-announcement").value.trim();
+      appConfig.extraNotice = document.getElementById("as-extra").value.trim();
+      appConfig.prices.room4Corridor = Number(document.getElementById("as-p4c").value) || 1700000;
+      appConfig.prices.room4Skylight = Number(document.getElementById("as-p4s").value) || 1900000;
+      appConfig.prices.room2Skylight = Number(document.getElementById("as-p2s").value) || 2700000;
+      appConfig.prices.electricPerKwh = Number(document.getElementById("as-elec").value) || 3500;
+      appConfig.prices.parkingFee = Number(document.getElementById("as-park").value) || 100000;
+      appConfig.pin = document.getElementById("as-pin").value.trim() || "1509";
+      saveConfigLocal();
+      renderTopAndPrices();
+      showToast("✅ Đã lưu Bảng giá, Thông báo & Mã PIN mới!");
+    }
+
+    function generateMarketingPost() {
+      const list = LIVE_ROOMS_DATA.map((r) => `✅ ${r.code}: ${r.slotsText} — ${r.status} (${r.priceText})`).join("\n");
+      const post = `🏠 CALI HOUSE - NGÔI NHÀ SINH VIÊN (15 Tô Hiệu, P. Đông Hòa, TP.HCM)
+📍 Sát Làng ĐHQG TP.HCM — Chỉ 3–6 phút tới ĐH Quốc Tế IU, Bách Khoa, KHTN, CNTT, UEL, KHXH&NV!
+
+✨ ĐẶC QUYỀN "3 MIỄN PHÍ" ĐỘC QUYỀN:
+💧 Nước sinh hoạt: FREE 100%
+🧺 Giặt chung (2 máy/tầng): FREE 100%
+🏢 Phí dịch vụ chung: FREE 100%
+
+🔥 QUỸ PHÒNG TRỐNG HIỆN TẠI:
+${list || "(Liên hệ Ms. Lan để cập nhật phòng trống mới nhất)"}
+
+🛡️ TIỆN ÍCH & AN NINH:
+• 1 Hầm 5 Lầu + Thang máy, bảo vệ 24/7, khóa vân tay giờ tự do.
+• Full nội thất (máy lạnh, tủ lạnh, bàn học, rèm che riêng tư từng giường), xách vali vào ở ngay.
+• Hỗ trợ xe điện, phân phòng Nam/Nữ riêng biệt (không nhận couple).
+
+📞 Liên hệ xem phòng chính chủ: Ms. Lan Chủ nhà — 0962 997 188 (Call/Zalo: https://zalo.me/0962997188)`;
+      document.getElementById("marketing-post-box").value = post;
+    }
+
+    function copyMarketingPost() {
+      const box = document.getElementById("marketing-post-box");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(box.value).catch(() => {});
+      }
+      showToast("📋 Đã copy bài đăng Facebook/Zalo! Chỉ cần dán lên hội nhóm.");
+    }
+
+    function updateGhUploadLink() {
+      const user = (document.getElementById("gh-username").value || "nguyenduyanh1323-dot").trim();
+      document.getElementById("gh-upload-url").value = `https://github.com/${user}/cali-house/upload/main`;
+    }
+
+    function copyGhLink() {
+      const url = document.getElementById("gh-upload-url").value;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).catch(() => {});
+      }
+      showToast("📋 Đã copy link upload GitHub Pages!");
+    }
+
+    function downloadUpdatedHtml() {
+      appConfig.rooms = LIVE_ROOMS_DATA;
+      // Cập nhật script config trong DOM hiện tại, đóng tạm modal để HTML sạch
+      document.getElementById("admin-modal").classList.add("hidden");
+      const cfgEl = document.getElementById("cali-house-config");
+      cfgEl.textContent = "\n" + JSON.stringify(appConfig, null, 2) + "\n  ";
+      const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      document.getElementById("admin-modal").classList.remove("hidden");
+
+      const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("⬇️ Đã tải file index.html mới nhất! Hãy upload lên GitHub Pages.");
+    }
+
+    // Khởi chạy toàn bộ trang
+    document.addEventListener("DOMContentLoaded", () => {
+      initConfig();
+      renderTopAndPrices();
+      renderRooms();
+      renderVideoPlaylist();
+      renderGallery();
+      setCalcParking(true);
+    });
+  </script>
+</body>
+</html>
