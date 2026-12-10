@@ -289,9 +289,8 @@
             <img
               id="hero-main-img"
               data-filename="01-Cali-House-Ra-Mat.png"
-              data-drive-id="1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd"
-              src="https://drive.google.com/thumbnail?id=1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd&sz=w1200"
-              onerror="handleMediaError(this, '01-Cali-House-Ra-Mat.png', '1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd')"
+              src="./01-Cali-House-Ra-Mat.png"
+              onerror="handleMediaError(this, '01-Cali-House-Ra-Mat.png')"
               alt="Toàn cảnh mặt tiền Cali House 15 Tô Hiệu trời xanh"
               class="w-full h-full object-cover"
             />
@@ -596,7 +595,7 @@
         <div id="video-player-stage" class="relative aspect-video bg-slate-900 flex items-center justify-center">
           <!-- Ảnh bìa tĩnh ban đầu, chỉ load iframe/video khi bấm -->
           <img id="video-poster-img"
-            src="https://lh3.googleusercontent.com/d/1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd=w1200"
+            src="./01-Cali-House-Ra-Mat.png"
             onerror="handleMediaError(this, '01-Cali-House-Ra-Mat.png')"
             alt="Video Cali House"
             class="w-full h-full object-cover opacity-80"
@@ -1023,34 +1022,34 @@
     // 1. DỮ LIỆU MEDIA THỰC TẾ 100% (20 ẢNH + 5 VIDEO)
     // =========================================================
     const GALLERY_IMAGES = [
-      { file: "01-Cali-House-Ra-Mat.png", id: "1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd", cat: "exterior", caption: "Toàn cảnh mặt tiền Cali House 15 Tô Hiệu trời xanh" },
-      { file: "Cali-House-Bai-Ra-Mat-1080x1080.png", id: "1mzvg9tgBdlKmoNH71f9wjD3V2dk3zzyf", cat: "exterior", caption: "Cali House - Ngôi Nhà Sinh Viên sát Làng ĐHQG" },
-      { file: "20260813_092810.jpg", id: "1o-vZAzd1qshueopgbnV7p1vqxOHvlMxs", cat: "exterior", caption: "Hệ thống khóa vân tay cổng ra vào thông minh" },
-      { file: "20260813_095924.jpg", id: "1wopBa45cB-kDN9rZ9PW7lwR1F9fu8amA", cat: "exterior", caption: "Sân thượng rộng rãi đón nắng gió tự nhiên, tầm nhìn thoáng" },
-      { file: "20260813_095912.jpg", id: "1l8ZcKB_I8SgLOaSRaHbU-HXULfDpqbHu", cat: "exterior", caption: "Khu vực sân thượng & phơi đồ thoáng gió trên tầng cao" },
-      { file: "20260813_095030.jpg", id: "1JAimhdJM7HnGJQ52BhjLtbwOfwm5DbA6", cat: "exterior", caption: "Không gian sân thượng sạch sẽ, thông thoáng trên lầu" },
-      { file: "20260813_095037.jpg", id: "1F3n3dDFMQh3kAT_Ujl4kQ71sZs1dYtB8", cat: "exterior", caption: "Một góc sân thượng & ban công đón ánh sáng tự nhiên" },
-      { file: "20260813_094807.jpg", id: "1mpEAoKIP2F0lZwxYDHzcM3m5eKfO1X4b", cat: "room", caption: "Không gian phòng mới tinh tươm sẵn sàng đón sinh viên vào ở ngay" },
-      { file: "20260813_110152.jpg", id: "1k1y_G9u-5vu0afJgKxeORXox_gjlYKYz", cat: "room", caption: "Bàn tiếp khách & khu vực trao đổi thoáng mát ngoài ban công" },
-      { file: "20260813_105857.jpg", id: "1hDSRC6eMjtRQz2Ie2zK2085nTVtxWIZk", cat: "lobby", caption: 'Khu vực phòng khách tầng trệt với khẩu hiệu "Về Cali House Là Về Nhà"' },
-      { file: "20260813_105943.jpg", id: "1FJasShXiswd-EaO_hmNFSVC7gzPsP1xe", cat: "lobby", caption: "Kệ sách & không gian trưng bày tại khu vực lễ tân tầng trệt" },
-      { file: "20260813_105847.jpg", id: "1NtjdphC2GznRc821KOfBhrLbOgEf67dx", cat: "exterior", caption: "Mặt tiền cổng ra vào nhìn từ khuôn viên phía trong tòa nhà" },
-      { file: "20260813_105843.jpg", id: "14e2b8fxoerw3yMKZZA8VjZc8U0t-XWVO", cat: "lobby", caption: "Sân trước thông thoáng nhìn từ sảnh tầng trệt ra cổng" },
-      { file: "20260813_105752.jpg", id: "1ql-ECquNK-3dXsxXsLz-QPMnhqjyDOZp", cat: "lobby", caption: "Góc giá sách và không gian sinh hoạt chung tại phòng lễ tân" },
-      { file: "20260813_105724.jpg", id: "18L3vd1l-bTQMi77m30SvDSJnk1VRY5QW", cat: "lobby", caption: "Khu vực bàn làm việc và đón tiếp sinh viên tại sảnh chính lễ tân" },
-      { file: "20260813_105835.jpg", id: "1zy6BqR2BOoIUiz5UB8wDUvjkENBZNo3K", cat: "room", caption: "Bàn uống nước & tiếp khách gọn gàng tại khu vực hành lang" },
-      { file: "20260813_100444.jpg", id: "1r9oovrd2Do02EXgz1-x6Rso4xfGtdGU0", cat: "lobby", caption: "Một góc không gian phòng khách & khu vực tiếp đón tầng trệt" },
-      { file: "20260813_100524.jpg", id: "1uJBK_z1JjNll7Tcct1Ai145mAJLqFR5H", cat: "lobby", caption: 'Không gian sảnh tiếp đón "Về Cali House Là Về Nhà"' },
-      { file: "20260813_100502.jpg", id: "18FEYJF4pNXRBqqryb6YHT_ezk_NY7VQm", cat: "lobby", caption: "Góc nhìn từ bên trong sảnh hướng ra cổng trước tòa nhà" },
-      { file: "20260813_100615.jpg", id: "1-Md2r9_BmgS5h1S42kSma5Iut4qKKPyT", cat: "lobby", caption: "Một góc kệ sách gọn gàng tại phòng lễ tân Cali House" }
+      { file: "01-Cali-House-Ra-Mat.png", cat: "exterior", caption: "Toàn cảnh mặt tiền Cali House 15 Tô Hiệu trời xanh" },
+      { file: "Cali-House-Bai-Ra-Mat-1080x1080.png", cat: "exterior", caption: "Cali House - Ngôi Nhà Sinh Viên sát Làng ĐHQG" },
+      { file: "20260813_092810.jpg", cat: "exterior", caption: "Hệ thống khóa vân tay cổng ra vào thông minh" },
+      { file: "20260813_095924.jpg", cat: "exterior", caption: "Sân thượng rộng rãi đón nắng gió tự nhiên, tầm nhìn thoáng" },
+      { file: "20260813_095912.jpg", cat: "exterior", caption: "Khu vực sân thượng & phơi đồ thoáng gió trên tầng cao" },
+      { file: "20260813_095030.jpg", cat: "exterior", caption: "Không gian sân thượng sạch sẽ, thông thoáng trên lầu" },
+      { file: "20260813_095037.jpg", cat: "exterior", caption: "Một góc sân thượng & ban công đón ánh sáng tự nhiên" },
+      { file: "20260813_094807.jpg", cat: "room", caption: "Không gian phòng mới tinh tươm sẵn sàng đón sinh viên vào ở ngay" },
+      { file: "20260813_110152.jpg", cat: "room", caption: "Bàn tiếp khách & khu vực trao đổi thoáng mát ngoài ban công" },
+      { file: "20260813_105857.jpg", cat: "lobby", caption: 'Khu vực phòng khách tầng trệt với khẩu hiệu "Về Cali House Là Về Nhà"' },
+      { file: "20260813_105943.jpg", cat: "lobby", caption: "Kệ sách & không gian trưng bày tại khu vực lễ tân tầng trệt" },
+      { file: "20260813_105847.jpg", cat: "exterior", caption: "Mặt tiền cổng ra vào nhìn từ khuôn viên phía trong tòa nhà" },
+      { file: "20260813_105843.jpg", cat: "lobby", caption: "Sân trước thông thoáng nhìn từ sảnh tầng trệt ra cổng" },
+      { file: "20260813_105752.jpg", cat: "lobby", caption: "Góc giá sách và không gian sinh hoạt chung tại phòng lễ tân" },
+      { file: "20260813_105724.jpg", cat: "lobby", caption: "Khu vực bàn làm việc và đón tiếp sinh viên tại sảnh chính lễ tân" },
+      { file: "20260813_105835.jpg", cat: "room", caption: "Bàn uống nước & tiếp khách gọn gàng tại khu vực hành lang" },
+      { file: "20260813_100444.jpg", cat: "lobby", caption: "Một góc không gian phòng khách & khu vực tiếp đón tầng trệt" },
+      { file: "20260813_100524.jpg", cat: "lobby", caption: 'Không gian sảnh tiếp đón "Về Cali House Là Về Nhà"' },
+      { file: "20260813_100502.jpg", cat: "lobby", caption: "Góc nhìn từ bên trong sảnh hướng ra cổng trước tòa nhà" },
+      { file: "20260813_100615.jpg", cat: "lobby", caption: "Một góc kệ sách gọn gàng tại phòng lễ tân Cali House" }
     ];
 
     const VIDEOS_LIST = [
-      { title: "1. Room Tour Toàn Cảnh Cali House 26s", file: "Cali-House-Reel-Ra-Mat-Giong-Nam.mp4", id: "1Zau7xRZGEsrn3X2Xu9hXt8XHhLg10HDH", thumbFile: "01-Cali-House-Ra-Mat.png", thumbId: "1xbfCDambSg3qq0Is5EkpQQsU0CZpjzZd", duration: "0:26" },
-      { title: "2. Phòng Ở & Giường Kín Đáo Riêng Tư", file: "20260813_101327.mp4", id: "1NkLnrNWpEv3OfZdDsfPOy-RCQ3hcquz_", thumbFile: "20260813_094807.jpg", thumbId: "1mpEAoKIP2F0lZwxYDHzcM3m5eKfO1X4b", duration: "Video thực tế" },
-      { title: "3. Góc Bếp Gọn Gàng & Tiện Nghi Sinh Hoạt", file: "Cali-House-Reel-15-08-Goc-Bep.mp4", id: "1KMQU4hpO5sdVBUEmXmTFv-kdze0-QSGn", thumbFile: "20260813_105835.jpg", thumbId: "1zy6BqR2BOoIUiz5UB8wDUvjkENBZNo3K", duration: "Video thực tế" },
-      { title: "4. Mặt Tiền, Thang Máy & Sân Thượng Cali House (20s)", file: "0814.mp4", id: "", localDirect: true, thumbFile: "20260813_105847.jpg", thumbId: "1NtjdphC2GznRc821KOfBhrLbOgEf67dx", duration: "0:20" },
-      { title: "5. Không Gian Phòng 4 Giường Có Rèm Che & WC Riêng (13s)", file: "20260813_093631.mp4", id: "", localDirect: true, thumbFile: "20260813_094807.jpg", thumbId: "1mpEAoKIP2F0lZwxYDHzcM3m5eKfO1X4b", duration: "0:13" }
+      { title: "1. Room Tour Toàn Cảnh Cali House 26s", file: "Cali-House-Reel-Ra-Mat-Giong-Nam.mp4", thumbFile: "01-Cali-House-Ra-Mat.png", duration: "0:26" },
+      { title: "2. Phòng Ở & Giường Kín Đáo Riêng Tư", file: "20260813_101327.mp4", thumbFile: "20260813_094807.jpg", duration: "Video thực tế" },
+      { title: "3. Góc Bếp Gọn Gàng & Tiện Nghi Sinh Hoạt", file: "Cali-House-Reel-15-08-Goc-Bep.mp4", thumbFile: "20260813_105835.jpg", duration: "Video thực tế" },
+      { title: "4. Thang Máy Tốc Độ Cao & Sân Phơi Từng Tầng", file: "20260813_101300.mp4", thumbFile: "20260813_095912.jpg", duration: "Video thực tế" },
+      { title: "5. Hầm Giữ Xe Bảo Vệ 24/7 & Hỗ Trợ Xe Máy Điện", file: "20260813_110609.mp4", thumbFile: "20260813_105847.jpg", duration: "Video thực tế" }
     ];
 
     const ZALO_URL = "https://zalo.me/0962997188";
@@ -1112,31 +1111,21 @@
     }
 
     // =========================================================
-    // 3. XỬ LÝ MEDIA DRIVE + FALLBACK CỤC BỘ + THƯ MỤC OFFLINE
+    // 3. XỬ LÝ MEDIA ĐỘC LẬP 100% (KHÔNG PHỤ THUỘC GOOGLE DRIVE)
     // =========================================================
-    const isLocalEnv = ["localhost", "127.0.0.1", ""].includes(window.location.hostname) || window.location.protocol === "file:";
-
-    function getDriveImgUrl(id) {
-      return `https://drive.google.com/thumbnail?id=${id}&sz=w1200`;
-    }
-
-    function getImgSrc(file, id) {
+    function getImgSrc(file) {
       if (offlineFileMap[file]) return offlineFileMap[file];
-      return isLocalEnv ? `./${file}` : getDriveImgUrl(id);
+      return `./${file}`;
     }
 
-    function handleMediaError(imgEl, filename, driveId) {
+    function handleMediaError(imgEl, filename) {
       if (offlineFileMap[filename]) {
         imgEl.src = offlineFileMap[filename];
         return;
       }
-      const step = imgEl.dataset.fallbackStep || "0";
-      if (step === "0") {
+      if (!imgEl.dataset.fallbackStep) {
         imgEl.dataset.fallbackStep = "1";
-        imgEl.src = isLocalEnv && driveId ? getDriveImgUrl(driveId) : `./${filename}`;
-      } else if (step === "1" && driveId) {
-        imgEl.dataset.fallbackStep = "2";
-        imgEl.src = `https://lh3.googleusercontent.com/d/${driveId}=w1200`;
+        imgEl.src = `./${filename}`;
       }
     }
 
@@ -1409,18 +1398,8 @@
     function playCurrentVideo() {
       const v = VIDEOS_LIST[activeVideoIdx];
       const stage = document.getElementById("video-player-stage");
-      if (offlineFileMap[v.file]) {
-        stage.innerHTML = `<video src="${offlineFileMap[v.file]}" controls autoplay playsinline class="w-full h-full bg-black"></video>`;
-      } else if (isLocalEnv || v.localDirect) {
-        stage.innerHTML = `<video src="./${v.file}" controls autoplay playsinline onerror="fallbackVideoToDrive('${v.id}')" class="w-full h-full bg-black"></video>`;
-      } else {
-        fallbackVideoToDrive(v.id);
-      }
-    }
-
-    function fallbackVideoToDrive(driveId) {
-      const stage = document.getElementById("video-player-stage");
-      stage.innerHTML = `<iframe src="https://drive.google.com/file/d/${driveId}/preview" allow="autoplay" allowfullscreen class="w-full h-full border-0"></iframe>`;
+      const srcUrl = offlineFileMap[v.file] ? offlineFileMap[v.file] : `./${v.file}`;
+      stage.innerHTML = `<video src="${srcUrl}" controls autoplay playsinline class="w-full h-full bg-black"></video>`;
     }
 
     function setGalleryFilter(cat) {
